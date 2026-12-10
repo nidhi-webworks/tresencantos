@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | TRES ENCANTOS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="pages/books.html">Books</a>
+        <a href="pages/cafe.html">Café</a>
+        <a href="pages/flowers.html">Flowers</a>
+        <a href="pages/gifts.html">Gifts</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html" class="header-action">
+            <span class="action-icon">♙</span>
+            <span>Login</span>
+        </a>
+        <a href="cart.html" class="header-action">
+            <span class="action-icon">♧</span>
+            <span>Cart</span>
+        </a>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">JOIN OUR LITTLE WORLD</p>
+        <h1>Create an Account</h1>
+        <p>Make room for more beautiful discoveries.</p>
+    </section>
+
+    <section class="category-section">
+        <div class="section-heading">
+            <p class="eyebrow">BECOME A PART OF OUR STORY</p>
+            <h2>Register</h2>
+        </div>
+
+        <div class="story-content">
+            <form id="registerForm">
+
+                <p>
+                    <label for="registerName">Full Name</label><br>
+                    <input type="text" id="registerName"
+                           placeholder="Enter your full name"
+                           autocomplete="name" required>
+                </p>
+
+                <p>
+                    <label for="registerEmail">Email Address</label><br>
+                    <input type="email" id="registerEmail"
+                           placeholder="Enter your email"
+                           autocomplete="email" required>
+                </p>
+
+                <p>
+                    <label for="registerPassword">Create Password</label><br>
+                    <input type="password" id="registerPassword"
+                           placeholder="Minimum 6 characters"
+                           minlength="6" autocomplete="new-password" required>
+                </p>
+
+                <p>
+                    <label for="confirmPassword">Confirm Password</label><br>
+                    <input type="password" id="confirmPassword"
+                           placeholder="Re-enter your password"
+                           minlength="6" autocomplete="new-password" required>
+                </p>
+
+                <button type="submit">Create Account</button>
+            </form>
+
+            <p id="registerMessage" aria-live="polite"></p>
+
+            <p>
+                Already registered?
+                <a href="login.html">Login here</a>
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

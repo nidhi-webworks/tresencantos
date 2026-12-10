@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café | TRES ENCANTOS</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        :root {
+            --cafe-ivory: #E5D6C2;
+            --cafe-cream: #F0E6D8;
+            --cafe-sage: #7D8565;
+            --cafe-rose: #C88F88;
+            --cafe-mocha: #715844;
+            --cafe-olive: #42472E;
+            --cafe-text: #3E352C;
+        }
+
+        body {
+            background: var(--cafe-ivory);
+            color: var(--cafe-text);
+        }
+
+        .cafe-hero {
+            min-height: 390px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 65px 22px;
+            box-sizing: border-box;
+            background:
+                linear-gradient(rgba(42, 39, 29, 0.43), rgba(42, 39, 29, 0.48)),
+                url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=85")
+                center 55% / cover no-repeat;
+        }
+
+        .cafe-hero-content {
+            max-width: 760px;
+            color: #F8F0E5;
+        }
+
+        .cafe-hero .eyebrow {
+            color: #E8C9B8;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 17px;
+        }
+
+        .cafe-hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(42px, 6vw, 68px);
+            font-weight: 400;
+            line-height: 1.12;
+            margin: 0 0 18px;
+        }
+
+        .cafe-hero p:last-child {
+            font-size: 16px;
+            line-height: 1.8;
+            margin: 0;
+            color: #F1E7DA;
+        }
+
+        .cafe-intro {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 65px 22px 35px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .cafe-intro .eyebrow {
+            color: var(--cafe-sage);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 13px;
+        }
+
+        .cafe-intro h2 {
+            color: var(--cafe-olive);
+            font-family: Georgia, serif;
+            font-size: clamp(30px, 4vw, 42px);
+            font-weight: 400;
+            margin: 0 0 13px;
+        }
+
+        .cafe-intro p:last-child {
+            color: var(--cafe-mocha);
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .cafe-collection {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 20px 25px 75px;
+            box-sizing: border-box;
+        }
+
+        .cafe-collection .product-grid {
+            display: grid !important;
+            grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+            gap: 25px !important;
+            width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .cafe-collection .product-card {
+            display: block !important;
+            width: 100% !important;
+            min-width: 0 !important;
+            margin: 0 !important;
+            padding: 0 0 20px !important;
+            box-sizing: border-box !important;
+            overflow: hidden;
+            text-align: center;
+            background: var(--cafe-cream);
+            border: 1px solid rgba(113, 88, 68, 0.16);
+            border-radius: 5px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cafe-collection .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(66, 71, 46, 0.12);
+        }
+
+        .cafe-collection .product-card img {
+            display: block;
+            width: 100% !important;
+            height: 235px !important;
+            object-fit: cover;
+            object-position: center;
+            background: var(--cafe-ivory);
+        }
+
+        .cafe-collection .product-card h3 {
+            color: var(--cafe-olive);
+            font-family: Georgia, serif;
+            font-size: 19px;
+            font-weight: 500;
+            margin: 17px 9px 8px;
+        }
+
+        .cafe-collection .product-card p {
+            color: var(--cafe-mocha);
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 5px 10px;
+        }
+
+        .cafe-collection .product-card strong {
+            display: block;
+            color: var(--cafe-olive);
+            font-size: 17px;
+            margin: 13px 0;
+        }
+
+        .cafe-collection .product-card button {
+            cursor: pointer;
+        }
+
+        .cafe-note {
+            max-width: 900px;
+            margin: 0 auto 70px;
+            padding: 32px 25px;
+            text-align: center;
+            background: #D9D9C6;
+            border-top: 1px solid rgba(66, 71, 46, 0.15);
+            border-bottom: 1px solid rgba(66, 71, 46, 0.15);
+            box-sizing: border-box;
+        }
+
+        .cafe-note h2 {
+            color: var(--cafe-olive);
+            font-family: Georgia, serif;
+            font-size: 28px;
+            font-weight: 400;
+            margin: 0 0 10px;
+        }
+
+        .cafe-note p {
+            color: var(--cafe-mocha);
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .site-footer {
+            background: var(--cafe-olive);
+            color: var(--cafe-cream);
+            text-align: center;
+            padding: 38px 20px;
+        }
+
+        .site-footer h2 {
+            font-family: Georgia, serif;
+            font-weight: 400;
+            letter-spacing: 3px;
+        }
+
+        .site-footer p {
+            color: #E5D6C2;
+        }
+
+        @media (max-width: 950px) {
+            .cafe-collection .product-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+            }
+        }
+
+        @media (max-width: 650px) {
+            .cafe-hero {
+                min-height: 320px;
+                padding: 50px 18px;
+            }
+
+            .cafe-hero .eyebrow {
+                letter-spacing: 2px;
+            }
+
+            .cafe-hero p:last-child {
+                font-size: 14px;
+            }
+
+            .cafe-intro {
+                padding: 45px 18px 25px;
+            }
+
+            .cafe-collection {
+                padding: 15px 14px 50px;
+            }
+
+            .cafe-collection .product-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+                gap: 14px !important;
+            }
+
+            .cafe-collection .product-card img {
+                height: 175px !important;
+            }
+
+            .cafe-collection .product-card h3 {
+                font-size: 16px;
+            }
+
+            .cafe-collection .product-card p {
+                font-size: 12px;
+            }
+
+            .cafe-note {
+                margin: 0 14px 45px;
+                padding: 27px 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+    </button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="../index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cafe.html" class="active">Café</a>
+        <a href="flowers.html">Flowers</a>
+        <a href="gifts.html">Gifts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="../login.html" class="header-action">
+            <span class="action-icon">♙</span>
+            <span>Login</span>
+        </a>
+
+        <a href="../cart.html" class="header-action">
+            <span class="action-icon">♧</span>
+            <span>Cart</span>
+        </a>
+    </div>
+</header>
+
+<main>
+
+    <section class="cafe-hero">
+        <div class="cafe-hero-content">
+            <p class="eyebrow">A LITTLE MOMENT OF BLISS</p>
+            <h1>Slow Down. Sip Something Lovely.</h1>
+            <p>From comforting coffee to delightful treats, discover little pleasures made for your everyday moments.</p>
+        </div>
+    </section>
+
+    <section class="cafe-intro">
+        <p class="eyebrow">THE CAFÉ COLLECTION</p>
+        <h2>Something Delicious Awaits</h2>
+        <p>Whether you love a refreshing drink or a sweet little treat, find your new favourite here.</p>
+    </section>
+
+    <section class="cafe-collection">
+
+        <div class="product-grid" id="cafeProductGrid">
+
+            <div class="product-card">
+                <img src="https://www.baikhao.com/assets/uploads/cover_20260613_200020_309390_81a8299f2ccd.webp" alt="Cold Cocoa" loading="eager">
+                <h3>Cold Cocoa</h3>
+                <p>Rich and chilled chocolate drink</p>
+                <strong>₹180</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://galaxyflavours.com/cdn/shop/files/Firefly_natural_mojito_in_a_glass_27065_1500x.jpg?v=1727273476" alt="Mint Mojito" loading="eager">
+                <h3>Mint Mojito</h3>
+                <p>Refreshing mint and lime cooler</p>
+                <strong>₹160</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.theteaempire.com.au/cdn/shop/files/Boba_c8230755-b37f-4fce-94c7-7ec5649b5d3b.png?v=1683572879" alt="Chocolate Boba Tea" loading="eager">
+                <h3>Chocolate Boba Tea</h3>
+                <p>Creamy chocolate with chewy pearls</p>
+                <strong>₹220</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/starbucks_chocolate_chip_frappuccino_grande.jpg" alt="Chocolate Chip Frappe" loading="eager">
+                <h3>Chocolate Chip Frappe</h3>
+                <p>Chilled chocolate chip frappe</p>
+                <strong>₹240</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.nescafe.com/rs/sites/default/files/2025-02/GZ147_%28_209440563_%29_Nes_ConEco3.0_B2_Article33%20-%20%20WetvsDryCappuccino-WhatsTheDifference_Image7-1066%20%C3%97%20970.jpg" alt="Cappuccino" loading="eager">
+                <h3>Cappuccino</h3>
+                <p>Classic coffee with creamy foam</p>
+                <strong>₹180</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/caramel_iced_latte.jpg" alt="Iced Caramel Latte" loading="eager">
+                <h3>Iced Caramel Latte</h3>
+                <p>Cold coffee with caramel sweetness</p>
+                <strong>₹220</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.luvele.com/cdn/shop/articles/strawberry_bubble_tea_04_1600x.png?v=1697436435" alt="Strawberry Boba Tea" loading="eager">
+                <h3>Strawberry Boba Tea</h3>
+                <p>Sweet strawberry milk tea with pearls</p>
+                <strong>₹220</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Matcha_Latte.jpg/960px-Matcha_Latte.jpg" alt="Matcha Latte" loading="eager">
+                <h3>Matcha Latte</h3>
+                <p>Smooth and creamy green tea latte</p>
+                <strong>₹240</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.sprinklesbakeandparty.co.za/cdn/shop/files/American_Brownie_Mix_1kg_1200x1200.png?v=1754409495" alt="Chocolate Brownie" loading="eager">
+                <h3>Chocolate Brownie</h3>
+                <p>Soft and fudgy chocolate delight</p>
+                <strong>₹150</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/classic_crunchy_chocolate_chip_cookies.jpg" alt="Chocolate Chip Cookies" loading="eager">
+                <h3>Chocolate Chip Cookies</h3>
+                <p>Freshly baked chocolate chip cookies</p>
+                <strong>₹120</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.squarespace-cdn.com/content/v1/5dda8663782768313a35b549/1618809203249-ZXR7PXOZ02U9JJRR3XH3/Singapore%2BDog-Friendly%2BCafe%2B%26%2BRestaurant%2BReview%2BAtlas%2BCoffeehouse%2BNeptune" alt="Butter Croissant" loading="eager">
+                <h3>Butter Croissant</h3>
+                <p>Flaky and buttery bakery favourite</p>
+                <strong>₹140</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://dreamtreatsja.com/cdn/shop/files/WhatsAppImage2025-06-17at18.45.10_9d096bfb.jpg?v=1750203967" alt="Blueberry Cheesecake" loading="eager">
+                <h3>Blueberry Cheesecake</h3>
+                <p>Creamy cheesecake with blueberry topping</p>
+                <strong>₹190</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cafe-note">
+        <h2>Made for Your Little Break</h2>
+        <p>A comforting cup, a favourite dessert and a moment to yourself. That's the TRES ENCANTOS café feeling.</p>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/shop.js"></script>
+
+</body>
+</html>

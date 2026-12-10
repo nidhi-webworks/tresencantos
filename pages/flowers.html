@@ -1,0 +1,775 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flowers | TRES ENCANTOS</title>
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+:root {
+    --ivory: #E5D6C2;
+    --cream: #F0E6D8;
+    --sage: #7D8565;
+    --sage-dark: #626D4D;
+    --rose: #C88F88;
+    --mocha: #715844;
+    --olive: #42472E;
+    --deep: #303722;
+    --text: #3E352C;
+}
+
+body {
+    background: var(--ivory) !important;
+    color: var(--text);
+}
+
+/* HEADER */
+.site-header {
+    background: var(--cream) !important;
+    border-bottom: 1px solid rgba(66,71,46,.2);
+    box-shadow: 0 5px 20px rgba(48,55,34,.09);
+}
+
+.brand-name,
+.navigation a,
+.header-action {
+    color: var(--olive) !important;
+}
+
+.navigation a.active,
+.navigation a:hover {
+    color: var(--sage-dark) !important;
+}
+
+/* HERO */
+.flower-hero {
+    position: relative;
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 75px 9%;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg,
+        rgba(35,42,27,.88) 0%,
+        rgba(35,42,27,.65) 43%,
+        rgba(35,42,27,.08) 100%),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=2000&q=90")
+        center 48% / cover no-repeat;
+}
+
+.flower-hero::after {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    border: 1px solid rgba(240,230,216,.4);
+    pointer-events: none;
+}
+
+.flower-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    color: var(--cream);
+}
+
+.flower-hero .eyebrow {
+    color: #E4B7AA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.flower-hero h1 {
+    color: var(--cream);
+    font-family: Georgia,serif;
+    font-size: clamp(48px,7vw,86px);
+    font-weight: 400;
+    line-height: 1.04;
+    margin: 0 0 24px;
+}
+
+.flower-hero h1 em {
+    color: #D9A69C;
+}
+
+.flower-hero p:last-child {
+    max-width: 460px;
+    color: #F0E6D8;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.flower-hero-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 15px 27px;
+    color: var(--olive);
+    background: var(--cream);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.flower-hero-button:hover {
+    background: var(--rose);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* OLIVE BRAND BAND */
+.flower-strip {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    background: var(--deep);
+    color: var(--cream);
+    padding: 24px 6%;
+    text-align: center;
+}
+
+.flower-strip div {
+    padding: 8px 12px;
+    border-right: 1px solid rgba(240,230,216,.2);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.flower-strip div:last-child {
+    border: none;
+}
+
+.flower-strip span {
+    color: var(--rose);
+    margin-right: 9px;
+}
+
+/* INTRO - RICH SAGE PANEL */
+.flower-intro {
+    position: relative;
+    padding: 95px 25px 90px;
+    text-align: center;
+    color: var(--cream);
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(225,199,177,.17), transparent 65%),
+        var(--sage-dark);
+}
+
+.flower-intro .eyebrow {
+    color: #E5B9AD;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.flower-intro h2 {
+    max-width: 780px;
+    margin: 0 auto 20px;
+    color: var(--cream);
+    font-family: Georgia,serif;
+    font-size: clamp(34px,5vw,55px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.flower-intro h2 em {
+    color: #E2B5A9;
+}
+
+.flower-intro p:last-of-type {
+    max-width: 650px;
+    margin: auto;
+    color: #F0E6D8;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.intro-ornament {
+    color: #E3B3A8;
+    font-size: 30px;
+    margin-top: 25px;
+}
+
+/* COLLECTION */
+.collection-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1450px;
+    margin: auto;
+    padding: 65px 45px 32px;
+    background: transparent;
+}
+
+.collection-heading .eyebrow {
+    color: var(--sage-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.collection-heading h2 {
+    margin: 10px 0 0;
+    color: var(--olive);
+    font-family: Georgia,serif;
+    font-size: clamp(32px,4vw,47px);
+    font-weight: 400;
+}
+
+.collection-heading > p {
+    max-width: 300px;
+    color: var(--mocha);
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: right;
+}
+
+/* WARM CREAM COLLECTION BACKGROUND */
+.flower-collection {
+    padding: 0 35px 90px;
+    background:
+        linear-gradient(135deg, #D8D8C3 0%, #E9DDCC 48%, #D8D5BD 100%) !important;
+}
+
+.flower-collection .product-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4,minmax(0,1fr)) !important;
+    gap: 27px !important;
+    width: 100% !important;
+    max-width: 1350px;
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+
+.flower-collection .product-card {
+    display: flex !important;
+    flex-direction: column;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 0 23px !important;
+    overflow: hidden;
+    text-align: left !important;
+    background: #F0E6D8 !important;
+    border: 1px solid rgba(66,71,46,.2) !important;
+    border-radius: 3px !important;
+    box-shadow: 0 8px 22px rgba(48,55,34,.1);
+    transition: transform .35s, box-shadow .35s;
+}
+
+.flower-collection .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(48,55,34,.19);
+}
+
+.flower-collection .product-card img {
+    display: block;
+    width: 100% !important;
+    height: 285px !important;
+    object-fit: cover !important;
+    background: var(--sage);
+    transition: transform .6s;
+}
+
+.flower-collection .product-card:hover img {
+    transform: scale(1.04);
+}
+
+.flower-collection .product-card h3 {
+    color: var(--olive) !important;
+    font-family: Georgia,serif;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    margin: 19px 18px 8px !important;
+}
+
+.flower-collection .product-card p {
+    min-height: 42px;
+    color: var(--mocha) !important;
+    font-size: 12px !important;
+    line-height: 1.7 !important;
+    margin: 0 18px 10px !important;
+}
+
+.flower-collection .product-card strong {
+    display: block;
+    color: var(--olive) !important;
+    font-family: Georgia,serif;
+    font-size: 21px !important;
+    margin: 8px 18px 15px !important;
+}
+
+.flower-collection .product-card button {
+    align-self: flex-start;
+    margin: 0 18px !important;
+    padding: 12px 19px;
+    color: var(--cream) !important;
+    background: var(--olive) !important;
+    border: 1px solid var(--olive) !important;
+    border-radius: 0 !important;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.flower-collection .product-card button:hover {
+    background: var(--rose) !important;
+    border-color: var(--rose) !important;
+    color: white !important;
+}
+
+/* LARGE FLORAL EDITORIAL IMAGE */
+.flower-story {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    min-height: 510px;
+    background: var(--olive);
+}
+
+.flower-story-image {
+    min-height: 510px;
+    background:
+        url("https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=1500&q=90")
+        center / cover no-repeat;
+}
+
+.flower-story-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 65px clamp(30px,6vw,90px);
+    color: var(--cream);
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(200,143,136,.15), transparent 60%),
+        var(--olive);
+}
+
+.flower-story-content .eyebrow {
+    color: #E2B4A9;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.flower-story-content h2 {
+    max-width: 520px;
+    color: var(--cream);
+    font-family: Georgia,serif;
+    font-size: clamp(35px,4vw,51px);
+    font-weight: 400;
+    line-height: 1.16;
+    margin: 18px 0;
+}
+
+.flower-story-content p:not(.eyebrow) {
+    max-width: 470px;
+    color: #E5D9C8;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.flower-story-content a {
+    display: inline-block;
+    margin-top: 22px;
+    padding-bottom: 8px;
+    color: #E7BDB1;
+    border-bottom: 1px solid #E7BDB1;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* COMING SOON - DUSTY ROSE AND CREAM */
+.coming-soon {
+    padding: 95px 25px;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 0% 100%, rgba(125,133,101,.24), transparent 45%),
+        radial-gradient(ellipse at 100% 0%, rgba(200,143,136,.22), transparent 45%),
+        var(--cream);
+}
+
+.coming-inner {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 35px;
+    background: rgba(229,214,194,.55);
+    border: 1px solid rgba(66,71,46,.25);
+    outline: 1px solid rgba(66,71,46,.12);
+    outline-offset: 8px;
+}
+
+.coming-soon .eyebrow {
+    color: var(--sage-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.coming-soon h2 {
+    color: var(--olive);
+    font-family: Georgia,serif;
+    font-size: clamp(34px,5vw,50px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.coming-copy {
+    max-width: 670px;
+    margin: auto;
+    color: var(--mocha);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.coming-highlight {
+    color: var(--sage-dark);
+    font-family: Georgia,serif;
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 25px 0 15px;
+}
+
+.coming-signoff {
+    color: #A86F69;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* FOOTER */
+.site-footer {
+    background: var(--deep) !important;
+    color: var(--cream) !important;
+    text-align: center;
+    padding: 50px 20px !important;
+}
+
+.site-footer h2 {
+    color: var(--cream) !important;
+    font-family: Georgia,serif;
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: 4px;
+}
+
+.site-footer p {
+    color: #DCCDB9 !important;
+}
+
+/* RESPONSIVE */
+@media(max-width:1050px) {
+    .flower-collection .product-grid {
+        grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+    }
+}
+
+@media(max-width:760px) {
+    .flower-hero {
+        min-height: 490px;
+        padding: 60px 8%;
+        background-position: 58% center;
+    }
+
+    .flower-strip {
+        padding: 16px 4%;
+    }
+
+    .flower-strip div {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .flower-intro {
+        padding: 70px 20px;
+    }
+
+    .collection-heading {
+        display: block;
+        padding: 48px 20px 25px;
+    }
+
+    .collection-heading > p {
+        text-align: left;
+        margin-top: 12px;
+    }
+
+    .flower-collection {
+        padding: 0 15px 65px;
+    }
+
+    .flower-collection .product-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+        gap: 15px !important;
+    }
+
+    .flower-collection .product-card img {
+        height: 205px !important;
+    }
+
+    .flower-collection .product-card h3 {
+        font-size: 16px !important;
+        margin: 14px 12px 7px !important;
+    }
+
+    .flower-collection .product-card p {
+        min-height: 55px;
+        font-size: 11px !important;
+        margin: 0 12px 8px !important;
+    }
+
+    .flower-collection .product-card strong {
+        font-size: 19px !important;
+        margin: 7px 12px 13px !important;
+    }
+
+    .flower-collection .product-card button {
+        margin: 0 12px !important;
+        padding: 11px 12px;
+        font-size: 9px !important;
+    }
+
+    .flower-story {
+        grid-template-columns: 1fr;
+    }
+
+    .flower-story-image {
+        min-height: 320px;
+    }
+
+    .flower-story-content {
+        padding: 55px 28px;
+    }
+
+    .coming-soon {
+        padding: 65px 20px;
+    }
+
+    .coming-inner {
+        padding: 38px 20px;
+    }
+}
+
+@media(max-width:420px) {
+    .flower-hero h1 {
+        font-size: 43px;
+    }
+
+    .flower-collection .product-card img {
+        height: 175px !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="../index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cafe.html">Café</a>
+        <a href="flowers.html" class="active">Flowers</a>
+        <a href="gifts.html">Gifts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="../login.html" class="header-action">
+            <span class="action-icon">♙</span><span>Login</span>
+        </a>
+        <a href="../cart.html" class="header-action">
+            <span class="action-icon">♧</span><span>Cart</span>
+        </a>
+    </div>
+</header>
+
+<main>
+
+<section class="flower-hero">
+    <div class="flower-hero-content">
+        <p class="eyebrow">THE ART OF GIVING FLOWERS</p>
+        <h1>Let Life<br>Bloom in <em>Colour.</em></h1>
+        <p>
+            Beautiful blooms, thoughtfully brought together.
+            Discover floral arrangements that make ordinary
+            moments feel a little more extraordinary.
+        </p>
+        <a href="#flowerProductGrid" class="flower-hero-button">
+            EXPLORE THE COLLECTION
+        </a>
+    </div>
+</section>
+
+<section class="flower-strip">
+    <div><span>✿</span> THOUGHTFUL ARRANGEMENTS</div>
+    <div><span>✿</span> BEAUTIFUL EVERYDAY MOMENTS</div>
+    <div><span>✿</span> MADE FOR GIFTING</div>
+</section>
+
+<section class="flower-intro">
+    <p class="eyebrow">A LITTLE SOMETHING BEAUTIFUL</p>
+    <h2>Flowers that say what<br><em>words sometimes cannot.</em></h2>
+    <p>
+        From timeless roses to cheerful seasonal blooms, find
+        an arrangement for birthdays, celebrations, thoughtful
+        surprises or simply because. Choose a little beauty
+        for someone you love.
+    </p>
+    <div class="intro-ornament">❀</div>
+</section>
+
+<div class="collection-heading">
+    <div>
+        <p class="eyebrow">CURATED WITH CARE</p>
+        <h2>The Floral Collection</h2>
+    </div>
+    <p>A collection of colours, textures and blooms for life's sweetest occasions.</p>
+</div>
+
+<section class="flower-collection">
+    <div class="product-grid" id="flowerProductGrid">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1563436798111-3763e8457811?auto=format&fit=crop&w=900&q=85" alt="Red Rose Bouquet" loading="eager">
+            <h3>Red Rose Bouquet</h3>
+            <p>Classic red roses for heartfelt moments</p>
+            <strong>₹899</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1609840533612-0cdfb9418281?auto=format&fit=crop&w=900&q=85" alt="Pink Rose Bouquet" loading="eager">
+            <h3>Pink Rose Bouquet</h3>
+            <p>Soft pink blooms with delicate greenery</p>
+            <strong>₹999</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=900&q=85" alt="Baby Pink Rose Bouquet" loading="eager">
+            <h3>Baby Pink Rose Bouquet</h3>
+            <p>Delicate baby pink roses for sweet moments</p>
+            <strong>₹1,099</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1793692631757-5735c4bed93b?auto=format&fit=crop&w=900&q=85" alt="White Lily Bouquet" loading="eager">
+            <h3>White Lily Bouquet</h3>
+            <p>Elegant white lilies with pink accents</p>
+            <strong>₹1,199</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1707412261764-ea65690b4b11?auto=format&fit=crop&w=900&q=85" alt="Pastel Tulips" loading="lazy">
+            <h3>Pastel Tulips</h3>
+            <p>Beautiful pink and white seasonal tulips</p>
+            <strong>₹1,099</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1587918236315-7fcd6554b370?auto=format&fit=crop&w=900&q=85" alt="Sunflower Bouquet" loading="lazy">
+            <h3>Sunflower Bouquet</h3>
+            <p>Bright sunflowers to bring instant joy</p>
+            <strong>₹799</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1626976109816-08cef8600d7d?auto=format&fit=crop&w=900&q=85" alt="Pink Peonies" loading="lazy">
+            <h3>Pink Peonies</h3>
+            <p>Romantic, full blooms in gentle pink shades</p>
+            <strong>₹1,499</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1522142540300-60ae5b4bc569?auto=format&fit=crop&w=900&q=85" alt="Orchid Arrangement" loading="lazy">
+            <h3>Orchid Arrangement</h3>
+            <p>Graceful orchids for an elegant gift</p>
+            <strong>₹1,299</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85" alt="Pink Bougainvillea and Lily Bouquet" loading="lazy">
+            <h3>Pink Bougainvillea & Lily Bouquet</h3>
+            <p>Vibrant pink bougainvillea with elegant pink lilies</p>
+            <strong>₹1,399</strong>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1771716051623-969182b776fc?auto=format&fit=crop&w=900&q=85" alt="Mixed Seasonal Bouquet" loading="lazy">
+            <h3>Mixed Seasonal Bouquet</h3>
+            <p>A cheerful mix of colourful fresh flowers</p>
+            <strong>₹1,099</strong>
+        </div>
+
+    </div>
+</section>
+
+<section class="flower-story">
+    <div class="flower-story-image"></div>
+    <div class="flower-story-content">
+        <p class="eyebrow">THE BEAUTY OF LITTLE THINGS</p>
+        <h2>A bloom can turn an ordinary day into a lovely memory.</h2>
+        <p>
+            At TRES ENCANTOS, we believe beauty belongs in
+            everyday life. A bouquet on the table, flowers
+            gifted without a reason, or a little colour in
+            someone's day — sometimes the smallest gestures
+            mean the most.
+        </p>
+        <a href="about.html">OUR STORY →</a>
+    </div>
+</section>
+
+<section class="coming-soon">
+    <div class="coming-inner">
+        <p class="eyebrow">A NEW LITTLE WORLD, STILL GROWING</p>
+        <h2>We're Just Getting Started...</h2>
+        <p class="coming-copy">
+            TRES ENCANTOS is a new little world of books, café
+            delights, beautiful flowers and thoughtful gifts.
+            We're continuously growing our collections,
+            discovering new favourites and adding more lovely
+            things for you to explore.
+        </p>
+        <p class="coming-highlight">
+            More books. More sips. More blooms. More beautiful surprises.
+        </p>
+        <p class="coming-signoff">
+            STAY TUNED. THERE'S SO MUCH MORE TO COME!
+        </p>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/shop.js"></script>
+
+</body>
+</html>

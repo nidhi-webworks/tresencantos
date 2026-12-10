@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders | TRES ENCANTOS</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .page-banner {
+            text-align: center;
+            padding: 65px 20px;
+            background: #E5D6C2;
+        }
+
+        .page-banner .eyebrow,
+        .section-heading .eyebrow {
+            color: #7D8565;
+            letter-spacing: 3px;
+            font-size: 12px;
+        }
+
+        .page-banner h1 {
+            color: #42472E;
+            font-family: Georgia, serif;
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .page-banner p {
+            color: #715844;
+        }
+
+        .category-section {
+            padding: 55px 7%;
+            background: #F0E6D8;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-heading h2 {
+            color: #42472E;
+            font-family: Georgia, serif;
+            font-size: 32px;
+        }
+
+        #ordersContent {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .order-card {
+            background: #E5D6C2;
+            border: 1px solid #d4c1a8;
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 25px;
+            color: #3E352C;
+            line-height: 1.8;
+        }
+
+        .order-card h3 {
+            font-family: Georgia, serif;
+            color: #42472E;
+            font-size: 22px;
+        }
+
+        .order-card h4 {
+            color: #715844;
+            margin-top: 18px;
+        }
+
+        .order-card hr {
+            border: 0;
+            border-top: 1px solid #c8b69e;
+            margin-top: 20px;
+        }
+
+        .order-card p {
+            margin: 7px 0;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .header-actions a {
+            color: #715844;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .header-actions a:hover {
+            color: #7D8565;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="index.html">Home</a>
+        <a href="pages/books.html">Books</a>
+        <a href="pages/cafe.html">Café</a>
+        <a href="pages/flowers.html">Flowers</a>
+        <a href="pages/gifts.html">Gifts</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html">Login</a>
+        <a href="cart.html">Cart</a>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">YOUR LITTLE JOURNEY</p>
+        <h1>My Orders</h1>
+        <p>Keep track of the beautiful things you've ordered.</p>
+    </section>
+
+    <section class="category-section">
+        <div class="section-heading">
+            <p class="eyebrow">ORDER HISTORY</p>
+            <h2>Your Orders</h2>
+        </div>
+
+        <div id="ordersContent">
+            <p>Loading your orders...</p>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/shop.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1173 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRES ENCANTOS | Books, Café, Flowers & Gifts</title>
+<meta name="description" content="Discover books, café favourites, flowers and thoughtful gifts at TRES ENCANTOS.">
+<meta name="theme-color" content="#343D2D">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+:root {
+    --olive:#343D2D;
+    --deep:#283126;
+    --sage:#788267;
+    --champagne:#F0E3D0;
+    --sand:#D9C4A7;
+    --rose:#C58C83;
+    --rose-dark:#925E58;
+    --espresso:#49382D;
+    --ink:#382F27;
+}
+
+* { box-sizing:border-box; }
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
+}
+
+body {
+    margin:0;
+    background:var(--champagne) !important;
+    color:var(--ink) !important;
+    font-family:"DM Sans",sans-serif;
+    overflow-x:hidden;
+}
+
+img { display:block; max-width:100%; }
+a { text-decoration:none; }
+button,input { font:inherit; }
+h1,h2,h3 { font-family:"Playfair Display",Georgia,serif; }
+
+/* ANNOUNCEMENT */
+
+.announcement-bar {
+    background:var(--olive) !important;
+    color:#FFF0DF !important;
+    text-align:center;
+    padding:11px 15px;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.5px;
+}
+
+/* HEADER */
+
+.site-header {
+    position:sticky !important;
+    top:0;
+    z-index:100;
+    background:#F0E3D0 !important;
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(52,61,45,.2);
+}
+
+.brand-name { letter-spacing:3px !important; }
+.brand-subtitle { letter-spacing:2px !important; }
+
+.navigation a,
+.header-action {
+    color:var(--olive) !important;
+}
+
+.navigation a:hover,
+.navigation a.active,
+.header-action:hover {
+    color:var(--rose-dark) !important;
+}
+
+/* BUTTONS */
+
+.primary-button,
+.story-button,
+.product-button {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    background:var(--olive) !important;
+    border:1px solid var(--olive) !important;
+    color:#FFF0DF !important;
+    padding:15px 23px;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    transition:.3s ease;
+    cursor:pointer;
+}
+
+.primary-button:hover,
+.story-button:hover,
+.product-button:hover {
+    background:var(--rose-dark) !important;
+    border-color:var(--rose-dark) !important;
+    transform:translateY(-3px);
+}
+
+/* HERO */
+
+.hero {
+    position:relative !important;
+    isolation:isolate;
+    display:grid !important;
+    grid-template-columns:.9fr 1.1fr;
+    align-items:center;
+    gap:clamp(30px,5vw,75px);
+    min-height:670px;
+    padding:75px clamp(24px,7vw,105px) !important;
+    background:
+        radial-gradient(circle at 8% 12%,rgba(197,140,131,.22),transparent 28%),
+        linear-gradient(125deg,#E9D9C2 0%,#F0E3D0 52%,#C9C9AE 100%) !important;
+    overflow:hidden;
+}
+
+.hero::before {
+    content:"";
+    position:absolute;
+    z-index:-1;
+    width:430px;
+    height:430px;
+    border:1px solid rgba(52,61,45,.2);
+    border-radius:50%;
+    left:-250px;
+    bottom:-220px;
+}
+
+.hero::after {
+    content:"READ · SIP · BLOOM";
+    position:absolute;
+    z-index:-1;
+    right:-45px;
+    top:30px;
+    font-family:"Playfair Display",serif;
+    font-size:clamp(50px,8vw,110px);
+    color:rgba(52,61,45,.07);
+    white-space:nowrap;
+    pointer-events:none;
+}
+
+.hero-content {
+    position:relative !important;
+    z-index:5 !important;
+    display:block !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    max-width:550px;
+    color:#382F27 !important;
+}
+
+.hero-content .eyebrow {
+    color:#925E58 !important;
+    font-size:10px !important;
+    font-weight:700;
+    letter-spacing:2.7px !important;
+    line-height:1.8;
+    text-transform:uppercase;
+    opacity:1 !important;
+}
+
+.hero-content h1 {
+    display:block !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    color:#343D2D !important;
+    -webkit-text-fill-color:#343D2D !important;
+    font-size:clamp(48px,5.5vw,77px) !important;
+    line-height:1.08 !important;
+    letter-spacing:-2px;
+    font-weight:500 !important;
+    margin:22px 0;
+    text-shadow:none !important;
+}
+
+.hero-content h1 em {
+    color:#925E58 !important;
+    -webkit-text-fill-color:#925E58 !important;
+    font-weight:400 !important;
+    font-style:italic;
+}
+
+.hero-content .hero-description {
+    color:#382F27 !important;
+    font-size:14px !important;
+    line-height:2 !important;
+    max-width:420px;
+    opacity:1 !important;
+}
+
+.hero-divider {
+    color:#925E58 !important;
+    margin:23px 0 !important;
+    letter-spacing:3px;
+}
+
+.hero-actions {
+    display:flex;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.hero-secondary {
+    color:#343D2D !important;
+    font-size:11px;
+    font-weight:700;
+    border-bottom:1px solid #788267;
+    padding-bottom:5px;
+}
+
+.hero-image {
+    position:relative !important;
+    z-index:2 !important;
+    height:clamp(400px,46vw,570px);
+    overflow:hidden;
+    border-radius:48% 48% 3px 3px !important;
+    background:#B9AA91;
+    box-shadow:0 24px 55px rgba(52,45,35,.2);
+}
+
+.hero-image img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center;
+    transition:transform .8s ease;
+}
+
+.hero-image:hover img { transform:scale(1.04); }
+
+.hero-image::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(0deg,rgba(29,35,25,.8),transparent 60%);
+}
+
+.hero-image-caption {
+    position:absolute;
+    z-index:3;
+    bottom:23px;
+    left:25px;
+    color:#FFF2E3 !important;
+}
+
+.hero-image-caption h2 {
+    color:#FFF2E3 !important;
+    font-size:15px;
+    letter-spacing:3px;
+}
+
+.hero-image-caption p {
+    color:#F4E7D7 !important;
+    font-size:11px;
+}
+
+/* EDITORIAL STRIP */
+
+.editorial-strip {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:clamp(15px,4vw,55px);
+    flex-wrap:wrap;
+    padding:22px 15px;
+    text-align:center;
+    background:var(--olive);
+}
+
+.editorial-strip span {
+    color:#F2E6D5 !important;
+    font-size:10px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.editorial-strip b { color:var(--rose) !important; }
+
+/* SECTION HEADINGS */
+
+.te-heading {
+    max-width:680px;
+    text-align:center;
+    margin:0 auto 43px;
+}
+
+.te-heading .eyebrow { color:var(--rose-dark) !important; }
+
+.te-heading h2 {
+    color:var(--olive) !important;
+    font-size:clamp(35px,4vw,51px) !important;
+    line-height:1.2;
+    font-weight:500;
+    margin:12px 0;
+}
+
+.te-heading p:last-child {
+    color:#594B3D !important;
+    font-size:13px;
+    line-height:1.9;
+}
+
+/* COLLECTIONS */
+
+.categories {
+    padding:88px clamp(22px,7vw,105px) !important;
+    background:
+        radial-gradient(circle at 90% 10%,rgba(197,140,131,.15),transparent 30%),
+        linear-gradient(135deg,#E5D3B9,#D7C9B2 60%,#C6C9AE) !important;
+}
+
+.category-grid {
+    display:grid !important;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:18px !important;
+}
+
+.category-card {
+    position:relative;
+    isolation:isolate;
+    display:flex !important;
+    flex-direction:column;
+    align-items:flex-start !important;
+    justify-content:flex-end !important;
+    min-height:355px !important;
+    padding:25px !important;
+    overflow:hidden;
+    border:0 !important;
+    border-radius:3px !important;
+    color:white !important;
+    text-align:left !important;
+    box-shadow:0 12px 28px rgba(52,45,35,.15);
+}
+
+.category-card::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-2;
+    background-position:center;
+    background-size:cover;
+    transition:transform .7s ease;
+}
+
+.category-card::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background:linear-gradient(0deg,rgba(27,34,24,.94),rgba(27,34,24,.35) 55%,rgba(27,34,24,.06));
+}
+
+.category-card:hover::before { transform:scale(1.07); }
+
+.books-card::before {
+    background-image:url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85");
+}
+.cafe-card::before {
+    background-image:url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=85");
+}
+.flowers-card::before {
+    background-image:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85");
+}
+.gifts-card::before {
+    background-image:url("images/gifts/gift-box.jpg");
+}
+
+.category-icon {
+    color:#F0C4B5 !important;
+    font-size:23px;
+}
+
+.category-card h3 {
+    color:#FFF4E8 !important;
+    font-size:31px !important;
+    font-weight:500 !important;
+    margin:9px 0;
+}
+
+.category-card p {
+    color:#F3E8D9 !important;
+    font-size:12px;
+    line-height:1.7;
+    margin:0 0 15px;
+}
+
+.category-link {
+    color:#F3C6B6 !important;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.4px;
+    text-transform:uppercase;
+}
+
+/* FEATURED PRODUCTS */
+
+.featured-section {
+    padding:88px clamp(22px,7vw,105px) !important;
+    background:linear-gradient(130deg,#C7C9AE,#DED0B9 52%,#CBBBA2) !important;
+}
+
+.product-grid {
+    display:grid !important;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:22px !important;
+}
+
+.product-card {
+    overflow:hidden;
+    background:#F0E3D0 !important;
+    border:1px solid rgba(52,61,45,.2) !important;
+    border-radius:3px !important;
+    box-shadow:0 10px 25px rgba(52,45,35,.1) !important;
+    transition:transform .35s ease,box-shadow .35s ease;
+}
+
+.product-card:hover {
+    transform:translateY(-7px);
+    box-shadow:0 18px 36px rgba(52,45,35,.19) !important;
+}
+
+.product-image {
+    height:265px;
+    position:relative;
+    overflow:hidden;
+    background:#C6B69E !important;
+}
+
+.product-image img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .6s ease;
+}
+
+.product-card:hover .product-image img { transform:scale(1.05); }
+
+.product-tag {
+    position:absolute;
+    top:13px;
+    left:13px;
+    padding:8px 11px;
+    background:var(--rose-dark) !important;
+    color:#FFF5EA !important;
+    font-size:8px;
+    font-weight:700;
+    letter-spacing:1.2px;
+}
+
+.product-info {
+    padding:20px !important;
+    background:#F0E3D0 !important;
+}
+
+.product-category {
+    color:var(--rose-dark) !important;
+    font-size:9px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.product-info h3 {
+    color:var(--olive) !important;
+    font-size:21px;
+    font-weight:500;
+    margin:9px 0;
+}
+
+.product-price {
+    color:var(--espresso) !important;
+    font-size:14px;
+    font-weight:700;
+    margin:10px 0 16px;
+}
+
+.product-button {
+    width:100%;
+    padding:13px 8px;
+    font-size:9px;
+}
+
+/* EXPERIENCE */
+
+.experience-section {
+    padding:78px clamp(22px,7vw,105px);
+    background:radial-gradient(ellipse at 90% 5%,rgba(165,170,143,.2),transparent 35%),linear-gradient(125deg,#283126,#424B34);
+}
+
+.experience-top {
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:30px;
+    margin-bottom:40px;
+}
+
+.experience-top .eyebrow { color:#E6B3A4 !important; }
+
+.experience-top h2 {
+    color:#FFF0DF !important;
+    font-size:clamp(35px,4vw,50px);
+    font-weight:400;
+    margin:12px 0 0;
+}
+
+.experience-top > p {
+    max-width:370px;
+    color:#E6DCCD !important;
+    font-size:12px;
+    line-height:1.9;
+}
+
+.experience-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    border-top:1px solid rgba(240,230,216,.25);
+}
+
+.experience-item { padding:28px 25px 10px 0; }
+
+.experience-item + .experience-item {
+    border-left:1px solid rgba(240,230,216,.2);
+    padding-left:25px;
+}
+
+.experience-number {
+    color:var(--rose) !important;
+    font-family:"Playfair Display",serif;
+    font-size:33px;
+}
+
+.experience-item h3 {
+    color:#FFF0DF !important;
+    font-size:22px;
+    font-weight:400;
+}
+
+.experience-item p {
+    color:#E6DCCD !important;
+    font-size:12px;
+    line-height:1.9;
+}
+
+/* STORY */
+
+.story-section {
+    display:grid;
+    grid-template-columns:1fr .9fr;
+    align-items:center;
+    gap:clamp(35px,7vw,90px);
+    padding:95px clamp(22px,8vw,115px) !important;
+    background:linear-gradient(120deg,#F0E3D0,#DED0B9 60%,#C7C9AE) !important;
+}
+
+.story-content { max-width:620px; }
+
+.story-content .eyebrow { color:var(--rose-dark) !important; }
+
+.story-content h2 {
+    color:var(--olive) !important;
+    font-size:clamp(40px,4.5vw,58px);
+    line-height:1.15;
+    font-weight:500;
+    margin:13px 0 22px;
+}
+
+.story-content p {
+    color:#514435 !important;
+    font-size:13px;
+    line-height:2;
+    margin-bottom:17px;
+}
+
+.story-visual {
+    position:relative;
+    min-height:420px;
+    overflow:hidden;
+    background:#B7A88F;
+    box-shadow:14px 14px 0 var(--sage);
+}
+
+.story-visual img {
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.story-visual::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(0deg,rgba(29,35,25,.8),transparent 65%);
+}
+
+.story-visual-caption {
+    position:absolute;
+    z-index:2;
+    bottom:25px;
+    left:25px;
+    color:#FFF2E3 !important;
+    font-size:26px;
+}
+
+/* PROMOTION */
+
+.promo-section {
+    padding:32px 20px;
+    background:var(--rose-dark);
+    text-align:center;
+}
+
+.promo-section p {
+    color:#FFF1E5 !important;
+    font-size:12px;
+    letter-spacing:1px;
+    line-height:1.9;
+    margin:0;
+}
+
+.promo-section strong {
+    color:white !important;
+    font-family:"Playfair Display",serif;
+    font-size:24px;
+    font-weight:400;
+}
+
+/* NEWSLETTER */
+
+.newsletter-section {
+    padding:80px 22px !important;
+    background:radial-gradient(circle at 85% 10%,rgba(197,140,131,.22),transparent 30%),linear-gradient(130deg,#D0D0B7,#E7D7C0) !important;
+    text-align:center;
+}
+
+.newsletter-content {
+    max-width:670px;
+    margin:auto;
+}
+
+.newsletter-content h2 {
+    color:var(--olive) !important;
+    font-size:clamp(35px,4vw,49px);
+    font-weight:500;
+    margin:12px 0;
+}
+
+.newsletter-content > p {
+    color:#514435 !important;
+    font-size:13px;
+    line-height:1.9;
+}
+
+.newsletter-form {
+    display:flex;
+    max-width:490px;
+    margin:27px auto 0;
+}
+
+.newsletter-form input {
+    min-width:0;
+    flex:1;
+    padding:15px;
+    border:1px solid #8A8D70 !important;
+    background:#F5EADB !important;
+    color:var(--ink) !important;
+    outline:none;
+    font-size:12px;
+}
+
+.newsletter-form input::placeholder {
+    color:#6C5B49;
+    opacity:1;
+}
+
+.newsletter-form button {
+    padding:0 22px;
+    border:none;
+    background:var(--olive) !important;
+    color:#FFF0DF !important;
+    cursor:pointer;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
+
+.newsletter-form button:hover { background:var(--rose-dark) !important; }
+
+#newsletterMessage {
+    display:none;
+    color:var(--olive) !important;
+    font-size:12px;
+    font-weight:600;
+    margin-top:15px;
+}
+
+#newsletterMessage.show { display:block; }
+
+/* FOOTER */
+
+.site-footer {
+    padding:52px 20px 25px;
+    background:var(--deep) !important;
+    color:#F0E3D0 !important;
+    text-align:center;
+}
+
+.site-footer h2 {
+    color:#FFF0DF !important;
+    font-size:29px;
+    font-weight:500;
+    letter-spacing:5px;
+    margin:0 0 14px;
+}
+
+.site-footer p {
+    color:#E9DDCE !important;
+    font-size:11px;
+    line-height:1.9;
+}
+
+.footer-links {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:22px;
+    margin:24px 0;
+}
+
+.footer-links a {
+    color:#F0E3D0 !important;
+    font-size:10px;
+    letter-spacing:1px;
+}
+
+.footer-links a:hover { color:#E6B3A4 !important; }
+
+.site-footer .copyright {
+    max-width:900px;
+    margin:25px auto 0;
+    padding-top:20px;
+    border-top:1px solid rgba(240,230,216,.2);
+    font-size:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+    .hero {
+        grid-template-columns:1fr;
+        padding:60px 30px !important;
+    }
+
+    .hero-image { height:460px; }
+
+    .category-grid,
+    .product-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .story-section { grid-template-columns:1fr 1fr; }
+}
+
+@media(max-width:650px) {
+    .announcement-bar {
+        font-size:9px;
+        letter-spacing:.6px;
+    }
+
+    .hero {
+        grid-template-columns:1fr;
+        padding:48px 20px !important;
+        gap:30px;
+    }
+
+    .hero-content { text-align:left !important; }
+
+    .hero-content h1 {
+        font-size:45px !important;
+        line-height:1.13 !important;
+    }
+
+    .hero-description { font-size:13px !important; }
+    .hero-image { height:340px; }
+
+    .editorial-strip {
+        gap:10px 17px;
+        padding:17px 10px;
+    }
+
+    .editorial-strip span {
+        font-size:8px;
+        letter-spacing:1px;
+    }
+
+    .categories,
+    .featured-section {
+        padding:60px 18px !important;
+    }
+
+    .category-grid,
+    .product-grid {
+        grid-template-columns:1fr;
+        gap:18px !important;
+    }
+
+    .category-card { min-height:280px !important; }
+    .product-image { height:300px; }
+
+    .experience-section { padding:60px 22px; }
+    .experience-top { display:block; }
+    .experience-grid { grid-template-columns:1fr; }
+
+    .experience-item,
+    .experience-item + .experience-item {
+        border-left:none;
+        border-bottom:1px solid rgba(240,230,216,.2);
+        padding:22px 0;
+    }
+
+    .story-section {
+        grid-template-columns:1fr;
+        padding:65px 22px !important;
+    }
+
+    .story-visual {
+        min-height:340px;
+        box-shadow:9px 9px 0 var(--sage);
+    }
+
+    .newsletter-form {
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .newsletter-form input,
+    .newsletter-form button {
+        min-height:48px;
+    }
+
+    .footer-links { gap:14px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement-bar">
+    ✦ FREE DELIVERY ON ORDERS OVER ₹750
+    &nbsp; | &nbsp;
+    10% OFF YOUR FIRST ORDER ✦
+</div>
+
+<header class="site-header">
+    <a href="index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="pages/books.html">Books</a>
+        <a href="pages/cafe.html">Café</a>
+        <a href="pages/flowers.html">Flowers</a>
+        <a href="pages/gifts.html">Gifts</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html" class="header-action">
+            <span class="action-icon">♙</span><span>Login</span>
+        </a>
+        <a href="cart.html" class="header-action">
+            <span class="action-icon">♧</span><span>Cart</span>
+        </a>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">AN EVERYDAY ESCAPE, THOUGHTFULLY CURATED</p>
+
+        <h1>
+            Three Charms.<br>
+            <em>One Beautiful</em><br>
+            Escape.
+        </h1>
+
+        <p class="hero-description">
+            A little reading, something lovely to sip,
+            and flowers to brighten the day.
+            Discover a thoughtfully curated world
+            where everyday moments feel special.
+        </p>
+
+        <div class="hero-divider">✧ ─── ❀ ─── ✧</div>
+
+        <div class="hero-actions">
+            <a href="#collections" class="primary-button">Explore Our World →</a>
+            <a href="pages/about.html" class="hero-secondary">Our Little Story ↗</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/banners/hero.jpg"
+             alt="Books, flowers and coffee in a cosy boutique setting"
+             fetchpriority="high">
+
+        <div class="hero-image-caption">
+            <h2>READ ✦ SIP ✦ BLOOM</h2>
+            <p>A beautiful escape for every little moment.</p>
+        </div>
+    </div>
+</section>
+
+<section class="editorial-strip">
+    <span>Thoughtfully Curated</span>
+    <b>✧</b>
+    <span>Everyday Little Luxuries</span>
+    <b>✧</b>
+    <span>Made to Bring Joy</span>
+</section>
+
+<section class="categories" id="collections">
+    <div class="te-heading">
+        <p class="eyebrow">DISCOVER OUR WORLD</p>
+        <h2>Four Ways to Find Your Joy</h2>
+        <p>From pages that inspire to little gifts that delight, find something beautiful for every mood.</p>
+    </div>
+
+    <div class="category-grid">
+        <a href="pages/books.html" class="category-card books-card">
+            <span class="category-icon">✧</span>
+            <h3>Books</h3>
+            <p>Read. Dream. Discover.</p>
+            <span class="category-link">Explore Books →</span>
+        </a>
+
+        <a href="pages/cafe.html" class="category-card cafe-card">
+            <span class="category-icon">☕</span>
+            <h3>Café</h3>
+            <p>Sip. Relax. Unwind.</p>
+            <span class="category-link">Explore Café →</span>
+        </a>
+
+        <a href="pages/flowers.html" class="category-card flowers-card">
+            <span class="category-icon">❀</span>
+            <h3>Flowers</h3>
+            <p>Bloom with happiness.</p>
+            <span class="category-link">Explore Flowers →</span>
+        </a>
+
+        <a href="pages/gifts.html" class="category-card gifts-card">
+            <span class="category-icon">♡</span>
+            <h3>Gifts</h3>
+            <p>Little treasures, big smiles.</p>
+            <span class="category-link">Discover Gifts →</span>
+        </a>
+    </div>
+</section>
+
+<section class="featured-section" id="featured">
+    <div class="te-heading">
+        <p class="eyebrow">HANDPICKED WITH LOVE</p>
+        <h2>Featured Collections</h2>
+        <p>Little treasures to make your day beautiful.</p>
+    </div>
+
+    <div class="product-grid">
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/books/atomic-habits.jpg" alt="Atomic Habits book" loading="lazy">
+                <span class="product-tag">BESTSELLER</span>
+            </div>
+            <div class="product-info">
+                <p class="product-category">BOOKS</p>
+                <h3>Atomic Habits</h3>
+                <p class="product-price">₹350</p>
+                <a href="pages/books.html" class="product-button">Explore Books →</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85" alt="Iced café drink" loading="lazy">
+                <span class="product-tag">CAFÉ FAVOURITE</span>
+            </div>
+            <div class="product-info">
+                <p class="product-category">CAFÉ</p>
+                <h3>Iced Café Favourite</h3>
+                <p class="product-price">₹220</p>
+                <a href="pages/cafe.html" class="product-button">Explore Café →</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/flowers/pink-paradise.jpg" alt="Pink Paradise rose bouquet" loading="lazy">
+                <span class="product-tag">FLOWER FAVOURITE</span>
+            </div>
+            <div class="product-info">
+                <p class="product-category">FLOWERS</p>
+                <h3>Pink Paradise Bouquet</h3>
+                <p class="product-price">₹599</p>
+                <a href="pages/flowers.html" class="product-button">Explore Flowers →</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/gifts/gift-box.jpg" alt="Elegant gift box" loading="lazy">
+                <span class="product-tag">SPECIAL GIFT</span>
+            </div>
+            <div class="product-info">
+                <p class="product-category">GIFT COLLECTION</p>
+                <h3>Enchanting Gift Box</h3>
+                <p class="product-price">₹850</p>
+                <a href="pages/gifts.html" class="product-button">Explore Gifts →</a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="experience-section">
+    <div class="experience-top">
+        <div>
+            <p class="eyebrow">THE TRES ENCANTOS FEELING</p>
+            <h2>More than a little shop.</h2>
+        </div>
+        <p>We bring together everyday pleasures and thoughtful gifts, creating a little world where you can slow down and enjoy the moment.</p>
+    </div>
+
+    <div class="experience-grid">
+        <article class="experience-item">
+            <span class="experience-number">01</span>
+            <h3>Find Your Next Story</h3>
+            <p>Explore books that inspire new thoughts, fresh perspectives and beautiful escapes.</p>
+        </article>
+        <article class="experience-item">
+            <span class="experience-number">02</span>
+            <h3>Take a Little Pause</h3>
+            <p>Discover café favourites and comforting treats made for life's slower moments.</p>
+        </article>
+        <article class="experience-item">
+            <span class="experience-number">03</span>
+            <h3>Make Someone Smile</h3>
+            <p>Find flowers and thoughtful gifts for the people and moments that matter.</p>
+        </article>
+    </div>
+</section>
+
+<section class="story-section">
+    <div class="story-content">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>A small idea.<br>A world of little joys.</h2>
+        <p>
+            TRES ENCANTOS began with a simple idea:
+            what if the things that make an ordinary day special
+            could come together in one place? A good book,
+            a comforting cup of coffee and a beautiful bunch of flowers.
+        </p>
+        <p>
+            We are at the beginning of our journey, learning,
+            creating and bringing our ideas together one step at a time.
+            Every collection is chosen with care, with the hope of
+            making everyday moments feel special.
+        </p>
+        <a href="pages/about.html" class="story-button">Discover Our Story →</a>
+    </div>
+
+    <div class="story-visual">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=85"
+             alt="Warm and welcoming café interior" loading="lazy">
+        <div class="story-visual-caption">A little world of beauty.</div>
+    </div>
+</section>
+
+<section class="promo-section">
+    <p>
+        <strong>A little something to make your first visit sweeter.</strong>
+        <br>
+        Enjoy 10% OFF your first order at TRES ENCANTOS.
+    </p>
+</section>
+
+<section class="newsletter-section">
+    <div class="newsletter-content">
+        <p class="eyebrow">A NOTE FROM OUR LITTLE WORLD</p>
+        <h2>Stay in Our Little Circle</h2>
+        <p>Discover new collections, thoughtful ideas and little moments of inspiration.</p>
+
+        <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail"
+                   placeholder="Enter your email address"
+                   aria-label="Email address"
+                   autocomplete="email" required>
+            <button type="submit">Join Us ✧</button>
+        </form>
+
+        <p id="newsletterMessage" role="status" aria-live="polite"></p>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+
+    <div class="footer-links">
+        <a href="index.html">HOME</a>
+        <a href="pages/books.html">BOOKS</a>
+        <a href="pages/cafe.html">CAFÉ</a>
+        <a href="pages/flowers.html">FLOWERS</a>
+        <a href="pages/gifts.html">GIFTS</a>
+        <a href="pages/about.html">ABOUT</a>
+        <a href="pages/contact.html">CONTACT</a>
+    </div>
+
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/shop.js"></script>
+
+<script>
+document.getElementById("newsletterForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const email = document.getElementById("newsletterEmail");
+    const message = document.getElementById("newsletterMessage");
+
+    if (!email.checkValidity()) {
+        email.reportValidity();
+        return;
+    }
+
+    message.textContent =
+        "Thank you for joining the TRES ENCANTOS circle! This is a demonstration subscription confirmation.";
+
+    message.classList.add("show");
+    this.reset();
+});
+</script>
+
+</body>
+</html>

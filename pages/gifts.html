@@ -1,0 +1,928 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gifts | TRES ENCANTOS</title>
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+:root {
+    --ivory: #E5D6C2;
+    --cream: #F0E6D8;
+    --champagne: #DCC8AC;
+    --sage: #7D8565;
+    --sage-dark: #626D4D;
+    --rose: #C88F88;
+    --rose-light: #DDB5AA;
+    --mocha: #715844;
+    --olive: #42472E;
+    --deep: #303722;
+    --text: #3E352C;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--text);
+    background: var(--ivory) !important;
+}
+
+/* HEADER */
+
+.site-header {
+    background: var(--cream) !important;
+    border-bottom: 1px solid rgba(66,71,46,.18);
+    box-shadow: 0 5px 20px rgba(48,55,34,.08);
+}
+
+.brand-name,
+.navigation a,
+.header-action {
+    color: var(--olive) !important;
+}
+
+.navigation a.active,
+.navigation a:hover {
+    color: var(--sage-dark) !important;
+}
+
+/* HERO */
+
+.gift-hero {
+    position: relative;
+    min-height: 610px;
+    display: flex;
+    align-items: center;
+    padding: 75px 9%;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(37,40,27,.87) 0%,
+            rgba(37,40,27,.65) 45%,
+            rgba(37,40,27,.10) 100%
+        ),
+        url("https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=2000&q=90")
+        center 50% / cover no-repeat;
+}
+
+.gift-hero::after {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    border: 1px solid rgba(240,230,216,.4);
+    pointer-events: none;
+}
+
+.gift-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    color: var(--cream);
+}
+
+.gift-hero .eyebrow {
+    color: #E6B9AE;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+}
+
+.gift-hero h1 {
+    color: var(--cream);
+    font-family: Georgia,serif;
+    font-size: clamp(47px,7vw,82px);
+    font-weight: 400;
+    line-height: 1.08;
+    margin: 0 0 22px;
+}
+
+.gift-hero h1 em {
+    color: #E1B3A8;
+}
+
+.gift-hero p:last-child {
+    max-width: 470px;
+    color: #F0E6D8;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.gift-hero-button {
+    display: inline-block;
+    margin-top: 27px;
+    padding: 15px 27px;
+    color: var(--olive);
+    background: var(--cream);
+    border: 1px solid var(--cream);
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.gift-hero-button:hover {
+    background: var(--rose);
+    border-color: var(--rose);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* BRAND STRIP */
+
+.gift-strip {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 24px 6%;
+    color: var(--cream);
+    background: var(--deep);
+    text-align: center;
+}
+
+.gift-strip div {
+    padding: 8px 12px;
+    border-right: 1px solid rgba(240,230,216,.2);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.gift-strip div:last-child {
+    border: none;
+}
+
+.gift-strip span {
+    color: var(--rose-light);
+    margin-right: 9px;
+}
+
+/* INTRODUCTION */
+
+.gift-intro {
+    padding: 90px 22px 85px;
+    text-align: center;
+    color: var(--cream);
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(225,199,177,.18), transparent 65%),
+        var(--sage-dark);
+}
+
+.gift-intro .eyebrow {
+    color: #E8BFB2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.gift-intro h2 {
+    max-width: 760px;
+    margin: 0 auto 19px;
+    color: var(--cream);
+    font-family: Georgia,serif;
+    font-size: clamp(34px,5vw,55px);
+    font-weight: 400;
+    line-height: 1.18;
+}
+
+.gift-intro h2 em {
+    color: #E5B8AC;
+}
+
+.gift-intro p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #F0E6D8;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.gift-ornament {
+    color: #E4B5AA;
+    font-size: 28px;
+    margin-top: 25px;
+}
+
+/* COLLECTION HEADING */
+
+.collection-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1400px;
+    margin: auto;
+    padding: 65px 40px 30px;
+}
+
+.collection-heading .eyebrow {
+    color: var(--sage-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.collection-heading h2 {
+    color: var(--olive);
+    font-family: Georgia,serif;
+    font-size: clamp(32px,4vw,46px);
+    font-weight: 400;
+    margin: 0;
+}
+
+.collection-heading > p {
+    max-width: 290px;
+    color: var(--mocha);
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: right;
+}
+
+/* PRODUCT COLLECTION */
+
+.gift-collection {
+    padding: 0 35px 95px;
+    background:
+        linear-gradient(135deg,#D8D7C2 0%,#E9DDCC 48%,#D9D1BE 100%) !important;
+}
+
+.gift-collection .product-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4,minmax(0,1fr)) !important;
+    gap: 27px !important;
+    width: 100% !important;
+    max-width: 1350px;
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+
+.gift-collection .product-card {
+    display: flex !important;
+    flex-direction: column;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 0 24px !important;
+    overflow: hidden;
+    text-align: left !important;
+    background: #F0E6D8 !important;
+    border: 1px solid rgba(66,71,46,.19) !important;
+    border-radius: 3px !important;
+    box-shadow: 0 8px 22px rgba(48,55,34,.09);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.gift-collection .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(48,55,34,.18);
+}
+
+.gift-collection .product-card img {
+    display: block;
+    width: 100% !important;
+    height: 285px !important;
+    object-fit: cover !important;
+    object-position: center;
+    background: var(--champagne);
+    transition: transform .6s ease;
+}
+
+.gift-collection .product-card:hover img {
+    transform: scale(1.045);
+}
+
+.gift-collection .product-card h3 {
+    color: var(--olive) !important;
+    font-family: Georgia,serif;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    line-height: 1.35;
+    margin: 20px 18px 8px !important;
+}
+
+.gift-collection .product-card p {
+    min-height: 43px;
+    color: var(--mocha) !important;
+    font-size: 12px !important;
+    line-height: 1.7 !important;
+    margin: 0 18px 10px !important;
+}
+
+.gift-collection .product-card strong {
+    display: block;
+    color: var(--olive) !important;
+    font-family: Georgia,serif;
+    font-size: 21px !important;
+    margin: 8px 18px 15px !important;
+}
+
+.gift-collection .product-card button {
+    align-self: flex-start;
+    margin: 0 18px !important;
+    padding: 12px 19px;
+    color: var(--cream) !important;
+    background: var(--olive) !important;
+    border: 1px solid var(--olive) !important;
+    border-radius: 0 !important;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gift-collection .product-card button:hover {
+    color: white !important;
+    background: var(--rose) !important;
+    border-color: var(--rose) !important;
+}
+
+/* EDITORIAL GIFTING FEATURE */
+
+.gift-editorial {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 510px;
+    background: var(--olive);
+}
+
+.gift-editorial-image {
+    min-height: 510px;
+    background:
+        url("https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1500&q=90")
+        center / cover no-repeat;
+}
+
+.gift-editorial-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 65px clamp(30px,6vw,90px);
+    color: var(--cream);
+    background:
+        radial-gradient(ellipse at 100% 0%,rgba(200,143,136,.16),transparent 60%),
+        var(--olive);
+}
+
+.gift-editorial-content .eyebrow {
+    color: #E5B7AA;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.gift-editorial-content h2 {
+    max-width: 520px;
+    color: var(--cream);
+    font-family: Georgia,serif;
+    font-size: clamp(35px,4vw,51px);
+    font-weight: 400;
+    line-height: 1.16;
+    margin: 18px 0;
+}
+
+.gift-editorial-content p:not(.eyebrow) {
+    max-width: 470px;
+    color: #E5D9C8;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.gift-editorial-content a {
+    display: inline-block;
+    margin-top: 22px;
+    padding-bottom: 8px;
+    color: #E7BDB1;
+    border-bottom: 1px solid #E7BDB1;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* GIFTING MESSAGE */
+
+.gift-message {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--rose);
+    color: var(--olive);
+}
+
+.gift-message-main {
+    padding: 65px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.gift-message-main .eyebrow {
+    color: #5C493B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.gift-message-main h2 {
+    font-family: Georgia,serif;
+    font-size: clamp(34px,4vw,49px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.gift-message-main p:last-child {
+    max-width: 440px;
+    color: #4F4235;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.gift-message-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 35px;
+    background: #DAB5A9;
+}
+
+.gift-message-side blockquote {
+    max-width: 420px;
+    color: var(--olive);
+    font-family: Georgia,serif;
+    font-size: clamp(25px,3vw,36px);
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0;
+}
+
+.gift-message-side span {
+    display: block;
+    color: var(--mocha);
+    font-family: Arial,sans-serif;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-top: 24px;
+}
+
+/* COMING SOON */
+
+.coming-soon {
+    padding: 90px 25px;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 0% 100%,rgba(125,133,101,.23),transparent 45%),
+        radial-gradient(ellipse at 100% 0%,rgba(200,143,136,.19),transparent 45%),
+        var(--cream);
+}
+
+.coming-inner {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 35px;
+    background: rgba(229,214,194,.55);
+    border: 1px solid rgba(66,71,46,.24);
+    outline: 1px solid rgba(66,71,46,.12);
+    outline-offset: 8px;
+}
+
+.coming-soon .eyebrow {
+    color: var(--sage-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.coming-soon h2 {
+    color: var(--olive);
+    font-family: Georgia,serif;
+    font-size: clamp(34px,5vw,50px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.coming-copy {
+    max-width: 670px;
+    margin: auto;
+    color: var(--mocha);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.coming-highlight {
+    color: var(--sage-dark);
+    font-family: Georgia,serif;
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 25px 0 15px;
+}
+
+.coming-signoff {
+    color: #A86F69;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: var(--deep) !important;
+    color: var(--cream) !important;
+    text-align: center;
+    padding: 50px 20px !important;
+}
+
+.site-footer h2 {
+    color: var(--cream) !important;
+    font-family: Georgia,serif;
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: 4px;
+}
+
+.site-footer p {
+    color: #DCCDB9 !important;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px) {
+    .gift-collection .product-grid {
+        grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+    }
+}
+
+@media(max-width:760px) {
+    .gift-hero {
+        min-height: 490px;
+        padding: 60px 8%;
+        background-position: 58% center;
+    }
+
+    .gift-strip {
+        padding: 16px 4%;
+    }
+
+    .gift-strip div {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .gift-intro {
+        padding: 70px 20px;
+    }
+
+    .collection-heading {
+        display: block;
+        padding: 48px 20px 25px;
+    }
+
+    .collection-heading > p {
+        text-align: left;
+        margin-top: 12px;
+    }
+
+    .gift-collection {
+        padding: 0 15px 65px;
+    }
+
+    .gift-collection .product-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+        gap: 15px !important;
+    }
+
+    .gift-collection .product-card img {
+        height: 205px !important;
+    }
+
+    .gift-collection .product-card h3 {
+        font-size: 16px !important;
+        margin: 14px 12px 7px !important;
+    }
+
+    .gift-collection .product-card p {
+        min-height: 55px;
+        font-size: 11px !important;
+        margin: 0 12px 8px !important;
+    }
+
+    .gift-collection .product-card strong {
+        font-size: 19px !important;
+        margin: 7px 12px 13px !important;
+    }
+
+    .gift-collection .product-card button {
+        margin: 0 12px !important;
+        padding: 11px 12px;
+        font-size: 9px !important;
+    }
+
+    .gift-editorial,
+    .gift-message {
+        grid-template-columns: 1fr;
+    }
+
+    .gift-editorial-image {
+        min-height: 320px;
+    }
+
+    .gift-editorial-content {
+        padding: 55px 28px;
+    }
+
+    .gift-message-main {
+        padding: 55px 28px;
+    }
+
+    .gift-message-side {
+        padding: 55px 25px;
+    }
+
+    .coming-soon {
+        padding: 65px 20px;
+    }
+
+    .coming-inner {
+        padding: 38px 20px;
+    }
+}
+
+@media(max-width:420px) {
+    .gift-hero h1 {
+        font-size: 43px;
+    }
+
+    .gift-collection .product-card img {
+        height: 175px !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+    </button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="../index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cafe.html">Café</a>
+        <a href="flowers.html">Flowers</a>
+        <a href="gifts.html" class="active">Gifts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="../login.html" class="header-action">
+            <span class="action-icon">♙</span>
+            <span>Login</span>
+        </a>
+
+        <a href="../cart.html" class="header-action">
+            <span class="action-icon">♧</span>
+            <span>Cart</span>
+        </a>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="gift-hero">
+        <div class="gift-hero-content">
+            <p class="eyebrow">THE ART OF THOUGHTFUL GIVING</p>
+            <h1>Make Every Moment <em>Memorable.</em></h1>
+            <p>
+                Beautifully curated hampers, thoughtful little
+                surprises and gifts that make people feel special.
+                Because the best presents come from the heart.
+            </p>
+            <a href="#giftProductGrid" class="gift-hero-button">
+                EXPLORE THE GIFT COLLECTION
+            </a>
+        </div>
+    </section>
+
+    <!-- BRAND STRIP -->
+    <section class="gift-strip">
+        <div><span>✿</span> THOUGHTFULLY CURATED</div>
+        <div><span>✿</span> BEAUTIFULLY PRESENTED</div>
+        <div><span>✿</span> MADE FOR SHARING JOY</div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="gift-intro">
+        <p class="eyebrow">A LITTLE JOY, BEAUTIFULLY WRAPPED</p>
+        <h2>Happiness comes in<br><em>beautiful little packages.</em></h2>
+        <p>
+            From floral surprises to indulgent treats, discover
+            thoughtfully curated hampers for birthdays, celebrations,
+            thank-you gestures and those moments when you simply
+            want to make someone's day.
+        </p>
+        <div class="gift-ornament">✧</div>
+    </section>
+
+    <!-- COLLECTION HEADING -->
+    <div class="collection-heading">
+        <div>
+            <p class="eyebrow">THE ART OF GIFTING</p>
+            <h2>The Gift Collection</h2>
+        </div>
+        <p>
+            Little details, beautiful presentations and thoughtful
+            surprises for every kind of celebration.
+        </p>
+    </div>
+
+    <!-- EIGHT ORIGINAL HAMPERS -->
+    <section class="gift-collection">
+        <div class="product-grid" id="giftProductGrid">
+
+            <div class="product-card">
+                <img
+                    src="https://bloomsandbeyond.shop/assets/home-studio-hamper.png"
+                    alt="Blush Floral Gift Hamper"
+                    loading="eager">
+                <h3>Blush Floral Gift Hamper</h3>
+                <p>Pastel flowers, chocolates and elegant treats</p>
+                <strong>₹1,499</strong>
+            </div>
+
+            <div class="product-card">
+                <img
+                    src="https://static.wixstatic.com/media/c37c2a_f4a7b2d55b98474a9add13b661b4dc47~mv2.jpg/v1/fill/w_2621%2Ch_2702%2Cal_c%2Cq_90%2Cenc_avif%2Cquality_auto/c37c2a_f4a7b2d55b98474a9add13b661b4dc47~mv2.jpg"
+                    alt="Birthday Celebration Gift Hamper"
+                    loading="eager">
+                <h3>Birthday Celebration Hamper</h3>
+                <p>A festive basket of birthday surprises</p>
+                <strong>₹1,299</strong>
+            </div>
+
+            <div class="product-card">
+                <img
+                    src="https://winch.uz/uploads/photos/8c858ff53a40b708302af358e960e046-4acf837a86.jpg"
+                    alt="Floral and Chocolate Gift Hamper"
+                    loading="eager">
+                <h3>Floral & Chocolate Hamper</h3>
+                <p>Beautiful blooms paired with assorted chocolates</p>
+                <strong>₹1,399</strong>
+            </div>
+
+            <div class="product-card">
+                <img
+                    src="https://www.giftbasket.page/hero_gift_basket.png"
+                    alt="Luxury Gourmet Gift Basket"
+                    loading="eager">
+                <h3>Gourmet Treats Hamper</h3>
+                <p>A curated basket of gourmet delights</p>
+                <strong>₹1,599</strong>
+            </div>
+
+            <div class="product-card">
+                <img
+                    src="https://healthyhampers.com.au/cdn/shop/articles/Gift_Mum_a_Day_of_Healthy_Rejuvenation_with_Healthy_Mother_s_Day_Gifts.jpg?v=1775384392&width=2048"
+                    alt="Pamper and Self-Care Gift Hamper"
+                    loading="lazy">
+                <h3>Pamper & Self-Care Hamper</h3>
+                <p>Chocolates, flowers and relaxing treats</p>
+                <strong>₹1,499</strong>
+            </div>
+
+            <div class="product-card">
+                <img
+                    src="https://www.gebzecicek.com.tr/uploads/slider/69efc8147efa6_1777322004.webp"
+                    alt="Chocolate and Rose Gift Hamper"
+                    loading="lazy">
+                <h3>Chocolate & Rose Hamper</h3>
+                <p>Romantic roses with a selection of chocolates</p>
+                <strong>₹1,199</strong>
+            </div>
+
+            <div class="product-card">
+                <img
+                    src="https://images.projektyslubne.pl/2025/11/c2a73554-f9eb-43f2-86bf-46a9621f98ec.webp"
+                    alt="Premium Celebration Hamper with gourmet gifts and florals"
+                    loading="lazy">
+                <h3>Premium Celebration Hamper</h3>
+                <p>A luxury basket of gourmet gifts and florals.</p>
+                <strong>₹1,799</strong>
+            </div>
+
+            <div class="product-card">
+                <img
+                    src="https://static.wixstatic.com/media/bfa856_946ba8dc8b3c40929dd626c85ace725a~mv2.jpg/v1/fit/w_500%2Ch_500%2Cq_90/file.jpg"
+                    alt="Pink Luxury Gift Basket"
+                    loading="lazy">
+                <h3>Pink Luxury Gift Basket</h3>
+                <p>A pretty collection of pampering gifts and treats</p>
+                <strong>₹1,599</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EDITORIAL GIFT FEATURE -->
+    <section class="gift-editorial">
+        <div class="gift-editorial-image"></div>
+
+        <div class="gift-editorial-content">
+            <p class="eyebrow">MORE THAN JUST A PRESENT</p>
+            <h2>It's not the gift. It's the feeling behind it.</h2>
+            <p>
+                A surprise for a friend, a little celebration at home
+                or a thoughtful gesture for someone you love.
+                We believe gifting is about making ordinary moments
+                feel meaningful. Every little surprise deserves
+                a beautiful moment.
+            </p>
+            <a href="about.html">DISCOVER OUR STORY →</a>
+        </div>
+    </section>
+
+    <!-- GIFTING MESSAGE -->
+    <section class="gift-message">
+        <div class="gift-message-main">
+            <p class="eyebrow">A THOUGHTFUL GESTURE</p>
+            <h2>Some feelings are best wrapped and given.</h2>
+            <p>
+                Make someone's day brighter with a little surprise.
+                Whether it's a celebration or an ordinary afternoon,
+                a thoughtful gift can make it unforgettable.
+            </p>
+        </div>
+
+        <div class="gift-message-side">
+            <blockquote>
+                "The joy of giving is in the little details."
+                <span>THE TRES ENCANTOS WAY</span>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- COMING SOON -->
+    <section class="coming-soon">
+        <div class="coming-inner">
+            <p class="eyebrow">A NEW LITTLE WORLD, STILL GROWING</p>
+            <h2>We're Just Getting Started...</h2>
+
+            <p class="coming-copy">
+                TRES ENCANTOS is a new little world of books, café
+                delights, beautiful flowers and thoughtful gifts.
+                We're continuously growing our collections,
+                discovering new favourites and adding more lovely
+                things for you to explore.
+            </p>
+
+            <p class="coming-highlight">
+                More books. More sips. More blooms. More beautiful surprises.
+            </p>
+
+            <p class="coming-signoff">
+                STAY TUNED. THERE'S SO MUCH MORE TO COME!
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/shop.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | TRES ENCANTOS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="pages/books.html">Books</a>
+        <a href="pages/cafe.html">Café</a>
+        <a href="pages/flowers.html">Flowers</a>
+        <a href="pages/gifts.html">Gifts</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html" class="header-action">
+            <span class="action-icon">♙</span>
+            <span>Login</span>
+        </a>
+        <a href="cart.html" class="header-action">
+            <span class="action-icon">♧</span>
+            <span>Cart</span>
+        </a>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Login</h1>
+        <p>Your little world of books, coffee and flowers awaits.</p>
+    </section>
+
+    <section class="category-section">
+        <div class="section-heading">
+            <p class="eyebrow">YOUR ACCOUNT</p>
+            <h2>Sign In to TRES ENCANTOS</h2>
+        </div>
+
+        <div class="story-content">
+            <form id="loginForm">
+
+                <p>
+                    <label for="loginEmail">Email Address</label><br>
+                    <input type="email" id="loginEmail"
+                           placeholder="Enter your email"
+                           autocomplete="email" required>
+                </p>
+
+                <p>
+                    <label for="loginPassword">Password</label><br>
+                    <input type="password" id="loginPassword"
+                           placeholder="Enter your password"
+                           autocomplete="current-password" required>
+                </p>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="loginMessage" aria-live="polite"></p>
+
+            <p>
+                Don't have an account?
+                <a href="register.html">Create an Account</a>
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

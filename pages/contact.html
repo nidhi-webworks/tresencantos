@@ -1,0 +1,887 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | TRES ENCANTOS</title>
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+:root {
+    --olive: #39432f;
+    --deep: #293326;
+    --sage: #737e60;
+    --sage-light: #a1a58a;
+    --cream: #e9ddca;
+    --ivory: #dfd0bb;
+    --rose: #bd837e;
+    --rose-dark: #986763;
+    --wood: #76563f;
+    --ink: #39372e;
+}
+
+/* BASE */
+
+body {
+    background: var(--cream);
+    color: var(--ink);
+}
+
+.contact-page,
+.contact-page * {
+    box-sizing: border-box;
+}
+
+.contact-page p {
+    margin-top: 0;
+}
+
+.contact-page .eyebrow {
+    color: #f0c6b7 !important;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.7;
+    text-transform: uppercase;
+    opacity: 1 !important;
+}
+
+/* HERO */
+
+.contact-hero {
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+    padding: 65px 8%;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: var(--deep);
+}
+
+.contact-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=2000&q=90")
+        center 55% / cover;
+}
+
+.contact-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(27,36,25,.97) 0%,
+        rgba(35,45,31,.90) 45%,
+        rgba(35,45,31,.25) 100%
+    );
+}
+
+.hero-content {
+    max-width: 660px;
+    color: #fff5e8 !important;
+    border-left: 3px solid var(--rose);
+    padding: 18px 0 18px 30px;
+}
+
+.hero-content h1 {
+    color: #fff5e8 !important;
+    font-family: Georgia, serif;
+    font-size: clamp(45px, 6vw, 76px);
+    line-height: 1.08;
+    font-weight: 400;
+    margin: 22px 0;
+}
+
+.hero-content h1 em {
+    color: #e2b0a3 !important;
+}
+
+.hero-content > p:last-child {
+    max-width: 470px;
+    color: #f4e9da !important;
+    font-size: 15px;
+    line-height: 1.9;
+    opacity: 1 !important;
+}
+
+/* INTRO STRIP */
+
+.welcome-strip {
+    background: var(--rose-dark);
+    color: #fff4e9 !important;
+    padding: 24px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.welcome-strip strong {
+    color: #fff4e9 !important;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.welcome-strip span {
+    color: #fff0e5 !important;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* ENQUIRY CARDS */
+
+.contact-types {
+    padding: 75px 8%;
+    background: var(--cream);
+}
+
+.section-heading {
+    max-width: 650px;
+    text-align: center;
+    margin: 0 auto 40px;
+}
+
+.section-heading .eyebrow {
+    color: var(--rose-dark) !important;
+}
+
+.section-heading h2 {
+    color: var(--olive) !important;
+    font-family: Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(34px, 4vw, 48px);
+    margin: 13px 0;
+}
+
+.section-heading > p:last-child {
+    color: #5b5145 !important;
+    line-height: 1.8;
+}
+
+.type-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.type-card {
+    min-height: 218px;
+    padding: 27px 22px;
+    background: #d6c7b1;
+    border-bottom: 4px solid var(--sage);
+    transition: .3s ease;
+}
+
+.type-card:nth-child(2) {
+    background: #d9c1b6;
+    border-color: var(--rose);
+}
+
+.type-card:nth-child(3) {
+    background: #c5c9ae;
+    border-color: var(--olive);
+}
+
+.type-card:nth-child(4) {
+    background: #cbb9a4;
+    border-color: var(--wood);
+}
+
+.type-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(44,40,30,.13);
+}
+
+.type-icon {
+    color: var(--olive) !important;
+    font-size: 27px;
+}
+
+.type-card h3 {
+    color: var(--deep) !important;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin: 17px 0 10px;
+}
+
+.type-card p {
+    color: #494438 !important;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* CONTACT SECTION */
+
+.contact-workspace {
+    padding: 80px 8%;
+    background: var(--olive);
+}
+
+.workspace-heading {
+    text-align: center;
+    color: var(--cream) !important;
+    margin: 0 auto 42px;
+}
+
+.workspace-heading h2 {
+    color: #fff1df !important;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 4vw, 49px);
+    font-weight: 400;
+    margin: 13px 0;
+}
+
+.workspace-heading > p:last-child {
+    color: #e9dfcf !important;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.workspace-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* PHOTO PANEL */
+
+.contact-photo {
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 35px;
+    overflow: hidden;
+    background: var(--deep);
+}
+
+.contact-photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1100&q=90")
+        center / cover;
+    transform: scale(1.02);
+}
+
+.contact-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(27,35,25,.97) 0%,
+        rgba(27,35,25,.60) 45%,
+        rgba(27,35,25,.08) 100%
+    );
+}
+
+.photo-caption {
+    position: relative;
+    z-index: 1;
+    max-width: 340px;
+}
+
+.photo-caption h3 {
+    color: #fff4e7 !important;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    line-height: 1.2;
+    font-weight: 400;
+    margin: 15px 0;
+    text-shadow: 0 2px 12px rgba(0,0,0,.5);
+}
+
+.photo-caption p {
+    color: #f4e9da !important;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* FORM */
+
+.form-panel {
+    padding: 38px;
+    background: #ded0bb;
+    color: var(--ink) !important;
+    border-top: 4px solid var(--rose);
+}
+
+.form-panel h2 {
+    color: var(--olive) !important;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: 400;
+    margin: 0 0 10px;
+}
+
+.form-subtitle {
+    color: #594f43 !important;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+.field label {
+    color: var(--olive) !important;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #b9aa94;
+    background: #f0e6d7;
+    color: #39372e !important;
+    font-family: inherit;
+    font-size: 13px;
+    border-radius: 0;
+    outline: none;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+    color: #75695a !important;
+    opacity: 1;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--sage);
+    box-shadow: 0 0 0 3px rgba(115,126,96,.15);
+}
+
+.field textarea {
+    min-height: 125px;
+    resize: vertical;
+}
+
+.submit-button {
+    grid-column: 1 / -1;
+    background: var(--olive);
+    color: #fff3e4 !important;
+    padding: 16px;
+    border: none;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: .25s;
+}
+
+.submit-button:hover {
+    background: var(--rose-dark);
+}
+
+.submit-button:disabled {
+    opacity: .7;
+    cursor: wait;
+}
+
+#contactResponse {
+    display: none;
+    grid-column: 1 / -1;
+    padding: 15px;
+    margin: 0;
+    background: #d0dbc2;
+    color: #293c27 !important;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#contactResponse.show {
+    display: block;
+}
+
+/* FAQ */
+
+.contact-faq {
+    padding: 80px 8%;
+    background: var(--ivory);
+}
+
+.faq-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    border-bottom: 1px solid #b9a991;
+}
+
+.faq-item summary {
+    position: relative;
+    list-style: none;
+    cursor: pointer;
+    padding: 22px 40px 22px 5px;
+    color: var(--olive) !important;
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 8px;
+    top: 17px;
+    color: var(--rose-dark);
+    font-size: 25px;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    color: #50483d !important;
+    padding: 0 35px 20px 5px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* CLOSING BANNER - HIGH CONTRAST */
+
+.contact-closing {
+    padding: 75px 8%;
+    text-align: center;
+    background: #596348;
+    color: #fff2e2 !important;
+}
+
+.contact-closing .eyebrow {
+    color: #f5c9b9 !important;
+    opacity: 1 !important;
+    font-weight: 700;
+}
+
+.contact-closing h2 {
+    color: #fff5e9 !important;
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.2;
+    font-weight: 400;
+    margin: 18px 0;
+}
+
+.contact-closing > p:last-child {
+    max-width: 600px;
+    margin: auto;
+    color: #f6ecdf !important;
+    font-size: 15px;
+    line-height: 1.9;
+    opacity: 1 !important;
+}
+
+/* FOOTER */
+
+.contact-footer {
+    background: #293326;
+    color: #f5eadb !important;
+    text-align: center;
+    padding: 45px 20px 24px;
+}
+
+.contact-footer h2 {
+    color: #fff0df !important;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin: 0 0 14px;
+}
+
+.contact-footer p {
+    color: #eee2d1 !important;
+    font-size: 13px;
+    margin: 9px 0;
+    opacity: 1 !important;
+}
+
+.contact-footer .copyright {
+    border-top: 1px solid rgba(255,255,255,.2);
+    padding-top: 20px;
+    margin-top: 25px;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .type-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .workspace-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-photo {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-hero {
+        min-height: 450px;
+        padding: 55px 7%;
+    }
+
+    .hero-content {
+        padding-left: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 47px;
+    }
+
+    .welcome-strip {
+        padding: 22px 7%;
+    }
+
+    .contact-types,
+    .contact-workspace,
+    .contact-faq {
+        padding: 60px 7%;
+    }
+
+    .type-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-photo {
+        min-height: 360px;
+        padding: 25px;
+    }
+
+    .photo-caption h3 {
+        font-size: 32px;
+    }
+
+    .form-panel {
+        padding: 25px 19px;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full,
+    .submit-button,
+    #contactResponse {
+        grid-column: 1;
+    }
+
+    .contact-closing {
+        padding: 60px 7%;
+    }
+
+    .faq-item summary {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="../index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cafe.html">Café</a>
+        <a href="flowers.html">Flowers</a>
+        <a href="gifts.html">Gifts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="../login.html" class="header-action">
+            <span class="action-icon">♙</span>
+            <span>Login</span>
+        </a>
+        <a href="../cart.html" class="header-action">
+            <span class="action-icon">♧</span>
+            <span>Cart</span>
+        </a>
+    </div>
+</header>
+
+<main class="contact-page">
+
+    <section class="contact-hero">
+        <div class="hero-content">
+            <p class="eyebrow">A LITTLE HELLO GOES A LONG WAY</p>
+            <h1>Let's make something <em>beautiful.</em></h1>
+            <p>
+                Have a question, need a recommendation or simply
+                want to say hello? We'd love to hear from you.
+                Every thoughtful message is welcome here.
+            </p>
+        </div>
+    </section>
+
+    <section class="welcome-strip">
+        <strong>Every little message matters.</strong>
+        <span>BOOKS · CAFÉ · FLOWERS · GIFTS</span>
+    </section>
+
+    <section class="contact-types">
+        <div class="section-heading">
+            <p class="eyebrow">WE'RE ALL EARS</p>
+            <h2>How Can We Help You?</h2>
+            <p>
+                Choose the kind of help you need. We want
+                your experience with our little world to feel easy.
+            </p>
+        </div>
+
+        <div class="type-grid">
+            <article class="type-card">
+                <span class="type-icon">✧</span>
+                <h3>Books & Reading</h3>
+                <p>Book recommendations, collection enquiries and reading suggestions.</p>
+            </article>
+
+            <article class="type-card">
+                <span class="type-icon">☕</span>
+                <h3>Café & Treats</h3>
+                <p>Questions about our drinks, sweet treats and café collection.</p>
+            </article>
+
+            <article class="type-card">
+                <span class="type-icon">❀</span>
+                <h3>Flowers & Gifts</h3>
+                <p>Help choosing thoughtful gifts and floral surprises.</p>
+            </article>
+
+            <article class="type-card">
+                <span class="type-icon">♡</span>
+                <h3>Order Support</h3>
+                <p>Questions about your shopping experience and orders.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="contact-workspace">
+        <div class="workspace-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>We'd love to hear from you.</h2>
+            <p>Tell us what's on your mind. A little note can make a big difference.</p>
+        </div>
+
+        <div class="workspace-grid">
+
+            <div class="contact-photo">
+                <div class="photo-caption">
+                    <p class="eyebrow">A MOMENT TO PAUSE</p>
+                    <h3>Good things begin with a conversation.</h3>
+                    <p>
+                        Whether it is a question, an idea or a suggestion,
+                        there is always room for one more conversation
+                        in our little world.
+                    </p>
+                </div>
+            </div>
+
+            <div class="form-panel">
+                <h2>Send Us a Message</h2>
+                <p class="form-subtitle">
+                    Fill in the details below. We appreciate you
+                    taking the time to reach out.
+                </p>
+
+                <form id="contactForm" class="contact-form">
+
+                    <div class="field">
+                        <label for="contactName">YOUR NAME *</label>
+                        <input type="text" id="contactName"
+                               name="name" placeholder="Your name"
+                               minlength="2" maxlength="60"
+                               autocomplete="name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="contactEmail">EMAIL ADDRESS *</label>
+                        <input type="email" id="contactEmail"
+                               name="email" placeholder="you@example.com"
+                               autocomplete="email" required>
+                    </div>
+
+                    <div class="field full">
+                        <label for="contactSubject">ENQUIRY TYPE *</label>
+                        <select id="contactSubject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="Books & Reading">Books & Reading</option>
+                            <option value="Café Collection">Café Collection</option>
+                            <option value="Flowers & Gifts">Flowers & Gifts</option>
+                            <option value="Order Support">Order Support</option>
+                            <option value="Feedback">Feedback & Suggestions</option>
+                            <option value="Other">Something Else</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="contactMessage">YOUR MESSAGE *</label>
+                        <textarea id="contactMessage" name="message"
+                                  placeholder="Write your message here..."
+                                  minlength="5" maxlength="1000"
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        SEND MY MESSAGE &nbsp; ✦
+                    </button>
+
+                    <p id="contactResponse" role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-faq">
+        <div class="section-heading">
+            <p class="eyebrow">A FEW QUICK ANSWERS</p>
+            <h2>Frequently Asked Questions</h2>
+            <p>Some useful answers to make your experience easier.</p>
+        </div>
+
+        <div class="faq-list">
+
+            <details class="faq-item">
+                <summary>Can I order from different collections?</summary>
+                <p>
+                    You can explore Books, Café, Flowers and Gifts
+                    through their respective collection pages and
+                    add available products to your shopping cart.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I ask about an order?</summary>
+                <p>
+                    Select Order Support in the contact form
+                    and describe your question in the message field.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I suggest a new product?</summary>
+                <p>
+                    Absolutely. Choose Feedback & Suggestions
+                    and tell us what you would like to see
+                    in a future collection.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Does this form send an actual email?</summary>
+                <p>
+                    This college demonstration uses a simulated
+                    contact form. It displays a confirmation after
+                    submission but does not send a real email.
+                </p>
+            </details>
+
+        </div>
+    </section>
+
+    <section class="contact-closing">
+        <p class="eyebrow">THREE CHARMS. ONE BEAUTIFUL ESCAPE.</p>
+        <h2>Until then, keep finding little joys.</h2>
+        <p>
+            Thank you for being a part of our growing little world.
+            We hope you find something here that makes your day
+            a little more beautiful.
+        </p>
+    </section>
+
+</main>
+
+<footer class="contact-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    if (!this.checkValidity()) {
+        this.reportValidity();
+        return;
+    }
+
+    const name = document.getElementById("contactName").value.trim();
+    const response = document.getElementById("contactResponse");
+
+    response.textContent =
+        "Thank you, " + name +
+        "! Your message has been received in this demonstration. " +
+        "We appreciate you reaching out to TRES ENCANTOS.";
+
+    response.classList.add("show");
+    this.reset();
+
+    response.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+});
+</script>
+
+</body>
+</html>

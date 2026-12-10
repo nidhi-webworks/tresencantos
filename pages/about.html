@@ -1,0 +1,629 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | TRES ENCANTOS</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        :root {
+            --ivory: #eadfce;
+            --cream: #f4ecdf;
+            --sage: #858b70;
+            --olive: #424832;
+            --deep: #303628;
+            --rose: #c58f88;
+            --mocha: #705747;
+            --ink: #39362e;
+        }
+
+        body {
+            background: var(--ivory);
+            color: var(--ink);
+        }
+
+        /* HERO */
+
+        .about-hero {
+            min-height: 590px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            padding: 75px 8%;
+            overflow: hidden;
+            background:
+                linear-gradient(90deg,
+                    rgba(43, 49, 34, .94) 0%,
+                    rgba(43, 49, 34, .78) 43%,
+                    rgba(43, 49, 34, .16) 100%),
+                url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=90")
+                center 52% / cover;
+        }
+
+        .about-hero::after {
+            content: "READ  •  SIP  •  BLOOM";
+            position: absolute;
+            right: -15px;
+            bottom: 30px;
+            color: rgba(255,255,255,.20);
+            font-family: Georgia, serif;
+            font-size: clamp(25px, 4vw, 48px);
+            letter-spacing: 7px;
+            transform: rotate(-90deg);
+            transform-origin: right bottom;
+        }
+
+        .about-hero-content {
+            max-width: 680px;
+            position: relative;
+            z-index: 1;
+            color: var(--cream);
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 3px;
+            font-weight: 700;
+        }
+
+        .about-hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(45px, 6.3vw, 79px);
+            line-height: 1.04;
+            font-weight: 400;
+            margin: 25px 0;
+        }
+
+        .about-hero h1 em {
+            color: #d9b4a5;
+            font-weight: 400;
+        }
+
+        .about-hero-content > p:last-child {
+            max-width: 480px;
+            font-size: 16px;
+            line-height: 1.9;
+            color: #eee4d7;
+        }
+
+        .hero-label {
+            display: inline-block;
+            border: 1px solid rgba(255,255,255,.45);
+            padding: 12px 20px;
+            margin-top: 22px;
+            font-size: 10px;
+            letter-spacing: 2px;
+        }
+
+        /* INTRODUCTION */
+
+        .about-intro {
+            padding: 100px 8%;
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 75px;
+            align-items: center;
+            background: var(--cream);
+        }
+
+        .intro-visual {
+            position: relative;
+            padding: 0 25px 25px 0;
+        }
+
+        .intro-visual img {
+            display: block;
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+        }
+
+        .intro-visual::after {
+            content: "";
+            position: absolute;
+            width: 75%;
+            height: 75%;
+            right: 0;
+            bottom: 0;
+            border: 1px solid var(--rose);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .intro-visual img {
+            position: relative;
+            z-index: 1;
+        }
+
+        .intro-caption {
+            position: absolute;
+            z-index: 2;
+            left: 20px;
+            bottom: 42px;
+            padding: 15px 22px;
+            background: var(--cream);
+            color: var(--olive);
+            font-family: Georgia, serif;
+            font-size: 18px;
+        }
+
+        .intro-copy h2,
+        .section-heading h2 {
+            font-family: Georgia, serif;
+            font-weight: 400;
+            font-size: clamp(35px, 4vw, 51px);
+            line-height: 1.17;
+            margin: 18px 0 25px;
+        }
+
+        .intro-copy p {
+            font-size: 15px;
+            line-height: 2;
+            margin-bottom: 18px;
+        }
+
+        .intro-signature {
+            margin-top: 28px;
+            color: var(--mocha);
+            font-family: Georgia, serif;
+            font-size: 22px;
+            font-style: italic;
+        }
+
+        /* BRAND STATEMENT */
+
+        .about-manifesto {
+            padding: 85px 8%;
+            text-align: center;
+            background: var(--olive);
+            color: var(--cream);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-manifesto::before,
+        .about-manifesto::after {
+            content: "✳";
+            position: absolute;
+            font-size: 120px;
+            color: rgba(255,255,255,.07);
+        }
+
+        .about-manifesto::before {
+            left: 6%;
+            top: 10px;
+        }
+
+        .about-manifesto::after {
+            right: 6%;
+            bottom: 0;
+        }
+
+        .about-manifesto h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(36px, 5vw, 59px);
+            font-weight: 400;
+            letter-spacing: 3px;
+            margin: 20px 0;
+        }
+
+        .about-manifesto p:last-child {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.9;
+            color: #e6dfd0;
+        }
+
+        /* THREE PILLARS */
+
+        .about-pillars {
+            padding: 100px 8%;
+            background: var(--ivory);
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 55px;
+        }
+
+        .section-heading > p:last-child {
+            line-height: 1.9;
+        }
+
+        .pillar-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 23px;
+        }
+
+        .pillar-card {
+            background: var(--cream);
+            padding: 36px 30px;
+            min-height: 285px;
+            position: relative;
+            border-top: 4px solid var(--sage);
+            box-shadow: 0 12px 30px rgba(60,48,35,.06);
+            transition: transform .3s, box-shadow .3s;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 18px 38px rgba(60,48,35,.12);
+        }
+
+        .pillar-card:nth-child(2) {
+            border-color: var(--rose);
+        }
+
+        .pillar-card:nth-child(3) {
+            border-color: var(--mocha);
+        }
+
+        .pillar-number {
+            font-family: Georgia, serif;
+            font-size: 39px;
+            color: var(--rose);
+        }
+
+        .pillar-card h3 {
+            font-family: Georgia, serif;
+            font-size: 27px;
+            font-weight: 400;
+            margin: 23px 0 14px;
+        }
+
+        .pillar-card p {
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        /* VISUAL BRAND SECTION */
+
+        .about-belief {
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            min-height: 480px;
+            background: var(--sage);
+            color: white;
+        }
+
+        .belief-image {
+            min-height: 430px;
+            background:
+                url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=90")
+                center / cover;
+        }
+
+        .belief-copy {
+            padding: 75px 11%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .belief-copy h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(35px, 4vw, 52px);
+            font-weight: 400;
+            line-height: 1.15;
+            margin: 20px 0;
+        }
+
+        .belief-copy p:last-child {
+            line-height: 2;
+            max-width: 480px;
+        }
+
+        /* CLOSING */
+
+        .about-closing {
+            padding: 95px 8%;
+            text-align: center;
+            background: var(--cream);
+        }
+
+        .about-closing h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(36px, 5vw, 57px);
+            font-weight: 400;
+            margin: 18px 0;
+        }
+
+        .about-closing > p:not(.eyebrow) {
+            max-width: 620px;
+            margin: 0 auto 30px;
+            line-height: 1.9;
+        }
+
+        .about-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 13px;
+        }
+
+        .about-links a {
+            text-decoration: none;
+            padding: 14px 24px;
+            background: var(--olive);
+            color: white;
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            transition: .25s;
+        }
+
+        .about-links a:hover {
+            background: var(--rose);
+        }
+
+        /* FOOTER */
+
+        .site-footer {
+            background: var(--deep);
+            color: var(--cream);
+            text-align: center;
+            padding: 50px 20px 25px;
+        }
+
+        .site-footer h2 {
+            font-family: Georgia, serif;
+            font-weight: 400;
+            letter-spacing: 4px;
+        }
+
+        .site-footer p {
+            margin: 10px 0;
+            color: #e6dccd;
+        }
+
+        .site-footer .copyright {
+            border-top: 1px solid rgba(255,255,255,.15);
+            padding-top: 22px;
+            margin-top: 30px;
+            font-size: 12px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 850px) {
+            .about-intro {
+                grid-template-columns: 1fr;
+                gap: 45px;
+                padding: 70px 7%;
+            }
+
+            .intro-visual img {
+                height: 390px;
+            }
+
+            .pillar-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-belief {
+                grid-template-columns: 1fr;
+            }
+
+            .belief-image {
+                min-height: 350px;
+            }
+
+            .belief-copy {
+                padding: 60px 8%;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .about-hero {
+                min-height: 490px;
+                padding: 65px 7%;
+                background-position: center;
+            }
+
+            .about-hero h1 {
+                font-size: 47px;
+            }
+
+            .about-hero::after {
+                display: none;
+            }
+
+            .about-manifesto,
+            .about-pillars,
+            .about-closing {
+                padding: 65px 7%;
+            }
+
+            .intro-visual img {
+                height: 320px;
+            }
+
+            .intro-caption {
+                font-size: 15px;
+                left: 10px;
+            }
+
+            .about-links a {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="../index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cafe.html">Café</a>
+        <a href="flowers.html">Flowers</a>
+        <a href="gifts.html">Gifts</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="../login.html" aria-label="Account">♙</a>
+        <a href="../cart.html" aria-label="Shopping cart">♧</a>
+    </div>
+</header>
+
+<main>
+
+    <section class="about-hero">
+        <div class="about-hero-content">
+            <p class="eyebrow">WELCOME TO OUR LITTLE WORLD</p>
+            <h1>Where little joys find <em>their place.</em></h1>
+            <p>
+                A cosy corner for curious readers, café lovers
+                and those who believe flowers can brighten
+                even the most ordinary day.
+            </p>
+            <span class="hero-label">THREE CHARMS. ONE BEAUTIFUL ESCAPE.</span>
+        </div>
+    </section>
+
+    <section class="about-intro">
+        <div class="intro-visual">
+            <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1100&q=90"
+                alt="Warm coffee in a cosy café setting">
+            <div class="intro-caption">Made for the moments in between.</div>
+        </div>
+
+        <div class="intro-copy">
+            <p class="eyebrow">THE IDEA BEHIND IT ALL</p>
+            <h2>One idea. Three little passions.</h2>
+
+            <p>
+                TRES ENCANTOS began with a simple thought:
+                why should the things that make us happy live
+                in separate worlds?
+            </p>
+
+            <p>
+                A good book, a comforting drink and a fresh
+                bunch of flowers can turn an ordinary day into
+                something worth remembering. We imagined a place
+                that brings these small pleasures together.
+            </p>
+
+            <p>
+                We are at the beginning of this journey, building
+                our collection one thoughtful detail at a time.
+                Our aim is to create an experience that feels
+                welcoming, personal and full of character.
+            </p>
+
+            <div class="intro-signature">A little charm in every detail.</div>
+        </div>
+    </section>
+
+    <section class="about-manifesto">
+        <p class="eyebrow">OUR LITTLE PHILOSOPHY</p>
+        <h2>READ ✦ SIP ✦ BLOOM</h2>
+        <p>
+            Three simple pleasures, each with its own charm.
+            Together, they remind us to pause, enjoy the present
+            and find beauty in the little things.
+        </p>
+    </section>
+
+    <section class="about-pillars">
+        <div class="section-heading">
+            <p class="eyebrow">THREE WORLDS, ONE HOME</p>
+            <h2>A little something for every kind of day.</h2>
+            <p>
+                Each part of TRES ENCANTOS brings a different
+                kind of happiness into everyday life.
+            </p>
+        </div>
+
+        <div class="pillar-grid">
+            <article class="pillar-card">
+                <span class="pillar-number">01</span>
+                <h3>Stories to Get Lost In</h3>
+                <p>
+                    From inspiring reads to stories that stay with you,
+                    our book collection celebrates the pleasure of
+                    turning a page and discovering a new perspective.
+                </p>
+            </article>
+
+            <article class="pillar-card">
+                <span class="pillar-number">02</span>
+                <h3>Moments to Savour</h3>
+                <p>
+                    A refreshing drink, a comforting treat or a little
+                    café indulgence — because sometimes happiness
+                    is simply taking a well-deserved pause.
+                </p>
+            </article>
+
+            <article class="pillar-card">
+                <span class="pillar-number">03</span>
+                <h3>Flowers to Remember</h3>
+                <p>
+                    Thoughtful floral choices bring colour, warmth
+                    and a touch of beauty to celebrations, gifts
+                    and ordinary days alike.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="about-belief">
+        <div class="belief-image"></div>
+
+        <div class="belief-copy">
+            <p class="eyebrow">THE THOUGHT BEHIND THE BRAND</p>
+            <h2>Not everything beautiful needs a special occasion.</h2>
+            <p>
+                A book bought just because, a favourite café treat
+                or flowers picked for no particular reason can be
+                just as meaningful as a grand celebration.
+                TRES ENCANTOS is about making room for those moments.
+            </p>
+        </div>
+    </section>
+
+    <section class="about-closing">
+        <p class="eyebrow">YOUR LITTLE ESCAPE AWAITS</p>
+        <h2>Come find your kind of charm.</h2>
+        <p>
+            Whether you are here for a new read, something delicious,
+            a thoughtful gift or flowers to brighten your day,
+            we are happy to have you in our little world.
+        </p>
+
+        <div class="about-links">
+            <a href="books.html">EXPLORE BOOKS</a>
+            <a href="cafe.html">VISIT OUR CAFÉ</a>
+            <a href="flowers.html">DISCOVER FLOWERS</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

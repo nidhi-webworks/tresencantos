@@ -1,0 +1,847 @@
+
+/* =================================
+   TRES ENCANTOS
+   Luxury Botanical Theme
+================================= */
+
+:root {
+    --warm-ivory: #E5D6C2;
+    --soft-cream: #F0E6D8;
+    --sage-green: #7D8565;
+    --dusty-rose: #C88F88;
+    --mocha-brown: #715844;
+    --deep-olive: #42472E;
+
+    --text-dark: #3E352C;
+    --white: #FFFFFF;
+
+    --heading-font: Georgia, serif;
+    --body-font: Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--warm-ivory);
+    color: var(--text-dark);
+    font-family: var(--body-font);
+}
+
+
+
+/* GENERAL */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ANNOUNCEMENT BAR */
+.announcement-bar {
+    background: var(--deep-olive);
+    color: var(--soft-cream);
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.announcement-bar span {
+    margin: 0 12px;
+    color: var(--dusty-rose);
+}
+
+/* HEADER */
+.site-header {
+    min-height: 100px;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--soft-cream);
+    border-bottom: 1px solid rgba(113, 88, 68, 0.2);
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 210px;
+    color: var(--mocha-brown);
+}
+
+.brand-symbol {
+    font-size: 25px;
+    color: var(--sage-green);
+    line-height: 1;
+}
+
+.brand-name {
+    font-family: var(--heading-font);
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.brand-subtitle {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 23px;
+}
+
+.navigation a {
+    font-family: var(--heading-font);
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--sage-green);
+}
+
+.header-actions {
+    display: flex;
+    gap: 20px;
+    font-size: 23px;
+    color: var(--mocha-brown);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    min-height: 480px;
+    padding: 65px 9%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 85% 40%,
+        rgba(125, 133, 101, 0.38),
+        transparent 48%),
+        linear-gradient(110deg,
+        var(--warm-ivory),
+        var(--soft-cream));
+}
+
+.hero-content {
+    max-width: 560px;
+}
+
+.eyebrow {
+    color: var(--sage-green);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: var(--deep-olive);
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.12;
+    font-weight: normal;
+}
+
+.hero-description {
+    color: var(--mocha-brown);
+    font-family: var(--heading-font);
+    font-size: 20px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.hero-divider {
+    color: var(--dusty-rose);
+    margin: 20px 0;
+    letter-spacing: 3px;
+}
+
+.primary-button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--dusty-rose);
+    color: white;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: var(--mocha-brown);
+    transform: translateY(-2px);
+}
+
+/* DECORATIVE HERO ART */
+/* REAL LIFESTYLE HERO IMAGE */
+
+/* HERO IMAGE WITH BRAND MESSAGE */
+
+.hero-image {
+    width: 100%;
+    height: 370px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    box-shadow: 0 12px 30px rgba(66, 71, 46, 0.12);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* TEXT OVERLAY */
+
+.hero-image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 15px 24px;
+    text-align: center;
+    color: #F5EBDD;
+    background: linear-gradient(
+        transparent,
+        rgba(48, 53, 36, 0.78)
+    );
+}
+
+.hero-image-caption h2 {
+    font-family: var(--heading-font);
+    font-size: 21px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+.hero-image-caption h2 span {
+    color: #D9AAA0;
+    padding: 0 5px;
+}
+
+.hero-image-caption p {
+    font-family: var(--heading-font);
+    font-size: 15px;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+@media (max-width: 650px) {
+    .hero-image {
+        height: 260px;
+    }
+
+    .hero-image-caption h2 {
+        font-size: 16px;
+    }
+
+    .hero-image-caption p {
+        font-size: 12px;
+    }
+}
+
+
+
+
+/* CATEGORY SECTION */
+.categories {
+    padding: 75px 6%;
+    background: var(--soft-cream);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-family: var(--heading-font);
+    color: var(--deep-olive);
+    font-size: 35px;
+    font-weight: normal;
+}
+
+.section-heading > p:last-child {
+    color: var(--mocha-brown);
+    margin-top: 8px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    min-height: 210px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(66, 71, 46, 0.2);
+}
+
+.books-card {
+    background: linear-gradient(135deg, #737B59, #42472E);
+}
+
+.cafe-card {
+    background: linear-gradient(135deg, #A78366, #715844);
+}
+
+.flowers-card {
+    background: linear-gradient(135deg, #C88F88, #986D69);
+}
+
+.category-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.category-card h3 {
+    font-family: var(--heading-font);
+    font-size: 27px;
+    font-weight: normal;
+}
+
+.category-card p {
+    font-size: 13px;
+    margin: 5px 0 15px;
+}
+
+.category-link {
+    font-size: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.7);
+}
+
+/* FOOTER */
+.site-footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: var(--deep-olive);
+    color: var(--soft-cream);
+}
+
+.site-footer h2 {
+    font-family: var(--heading-font);
+    letter-spacing: 3px;
+    font-weight: normal;
+}
+
+.site-footer p {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.copyright {
+    margin-top: 22px !important;
+    opacity: 0.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 900px) {
+    .site-header {
+        flex-wrap: wrap;
+    }
+
+    .navigation {
+        gap: 13px;
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+}
+
+@media (max-width: 650px) {
+    .site-header {
+        min-height: 80px;
+        padding: 12px 5%;
+    }
+
+    .brand {
+        align-items: flex-start;
+        min-width: 0;
+    }
+
+    .brand-name {
+        font-size: 19px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 0;
+    }
+
+    .navigation.show {
+        display: flex;
+    }
+
+    .header-actions {
+        font-size: 20px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-art {
+        min-height: 250px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* FEATURED COLLECTIONS */
+
+.featured-section {
+    padding: 75px 6%;
+    background: var(--warm-ivory);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 38px;
+}
+
+.product-card {
+    background: var(--soft-cream);
+    border: 1px solid rgba(113, 88, 68, 0.15);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(66, 71, 46, 0.12);
+}
+
+.product-image {
+    height: 235px;
+    position: relative;
+    overflow: hidden;
+    background: #E4D9C7;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--deep-olive);
+    color: var(--soft-cream);
+    padding: 5px 9px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.product-info {
+    padding: 18px 15px 20px;
+    text-align: center;
+}
+
+.product-category {
+    color: var(--sage-green);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.product-info h3 {
+    font-family: var(--heading-font);
+    color: var(--mocha-brown);
+    font-size: 19px;
+    font-weight: normal;
+    min-height: 48px;
+}
+
+.product-price {
+    color: var(--deep-olive);
+    font-weight: bold;
+    font-size: 16px;
+    margin: 8px 0 15px;
+}
+
+.product-button {
+    display: inline-block;
+    background: var(--dusty-rose);
+    color: white;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.product-button:hover {
+    background: var(--deep-olive);
+}
+
+@media (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 260px;
+    }
+}
+
+
+/* OUR STORY */
+
+.story-section {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 45px;
+    padding: 75px 9%;
+    background: var(--soft-cream);
+}
+
+.story-content {
+    max-width: 570px;
+}
+
+.story-content h2,
+.newsletter-content h2 {
+    font-family: var(--heading-font);
+    font-size: 38px;
+    font-weight: normal;
+    color: var(--deep-olive);
+    margin-bottom: 18px;
+}
+
+.story-content > p:not(.eyebrow) {
+    color: var(--mocha-brown);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.story-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 22px;
+    border: 1px solid var(--sage-green);
+    border-radius: 25px;
+    color: var(--deep-olive);
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.story-button:hover {
+    background: var(--deep-olive);
+    color: var(--soft-cream);
+}
+
+.story-decoration {
+    min-height: 220px;
+    background: linear-gradient(
+        135deg,
+        var(--sage-green),
+        var(--deep-olive)
+    );
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 25px;
+    color: var(--soft-cream);
+    font-family: var(--heading-font);
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.story-flower {
+    color: #E3B5A9;
+    font-size: 25px;
+}
+
+
+/* NEWSLETTER */
+
+.newsletter-section {
+    padding: 65px 20px;
+    text-align: center;
+    background: var(--warm-ivory);
+}
+
+.newsletter-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.newsletter-content > p:not(.eyebrow) {
+    color: var(--mocha-brown);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 490px;
+    margin: auto;
+    padding: 5px;
+    background: var(--soft-cream);
+    border: 1px solid rgba(113, 88, 68, 0.2);
+    border-radius: 30px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--mocha-brown);
+    font-size: 13px;
+}
+
+.newsletter-form button {
+    padding: 12px 23px;
+    border: none;
+    border-radius: 25px;
+    background: var(--dusty-rose);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+    background: var(--deep-olive);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .story-section {
+        grid-template-columns: 1fr;
+        padding: 50px 6%;
+    }
+
+    .story-content h2,
+    .newsletter-content h2 {
+        font-size: 30px;
+    }
+
+    .story-decoration {
+        min-height: 160px;
+        font-size: 15px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        border-radius: 12px;
+        gap: 8px;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+    }
+}
+
+/* Add to Cart Button */
+.product-card .add-cart-btn {
+    display: block;
+    margin: 14px auto 20px;
+    padding: 12px 26px;
+    background-color: #7D8565;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.product-card .add-cart-btn:hover {
+    background-color: #42472E;
+}
+
+
+/* TRES ENCANTOS - Shopping Cart Design */
+
+#cartContent {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #F0E6D8;
+    border-radius: 12px;
+    color: #3E352C;
+}
+
+#cartContent .cart-item {
+    padding: 22px;
+    margin-bottom: 18px;
+    background: #E5D6C2;
+    border-radius: 10px;
+}
+
+#cartContent .cart-item h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #715844;
+    margin-bottom: 15px;
+}
+
+#cartContent .cart-item p {
+    margin: 10px 0;
+}
+
+#cartContent button {
+    padding: 9px 17px;
+    margin: 8px 5px 0 0;
+    background: #7D8565;
+    color: white;
+    border: none;
+    border-radius: 22px;
+    cursor: pointer;
+}
+
+#cartContent button:hover {
+    background: #42472E;
+}
+
+#cartContent h2 {
+    margin: 25px 0;
+    color: #42472E;
+    font-family: Georgia, serif;
+}
+
+#cartContent a {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #C88F88;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+#cartContent a:hover {
+    background: #715844;
+}
+
+
+/* TRES ENCANTOS - Elegant Login & Cart Header */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.header-action {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 13px;
+    border: 1px solid #7D8565;
+    border-radius: 25px;
+    color: #715844;
+    background: #F0E6D8;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 50%;
+    background: #E5D6C2;
+    color: #42472E;
+    font-size: 17px;
+}
+
+.header-action:hover {
+    background: #C88F88;
+    border-color: #C88F88;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.header-action:hover .action-icon {
+    background: #F0E6D8;
+    color: #715844;
+}

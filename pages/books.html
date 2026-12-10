@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Books | TRES ENCANTOS</title>
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+:root {
+    --ivory:#E5D6C2;
+    --cream:#F0E6D8;
+    --sage:#7D8565;
+    --rose:#C88F88;
+    --mocha:#715844;
+    --olive:#42472E;
+    --ink:#3E352C;
+}
+
+body {
+    background:var(--ivory) !important;
+    color:var(--ink);
+}
+
+.site-header {
+    background:var(--cream) !important;
+    border-bottom:1px solid rgba(66,71,46,.15);
+}
+
+.announcement-bar {
+    background:var(--olive) !important;
+    color:var(--cream) !important;
+}
+
+/* BOOKS INTRODUCTION */
+
+.page-banner {
+    min-height:390px;
+    padding:65px clamp(22px,7vw,100px) !important;
+    display:grid !important;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:55px;
+    text-align:left !important;
+    background:var(--cream) !important;
+    overflow:hidden;
+}
+
+.books-intro-text {
+    max-width:570px;
+}
+
+.books-intro-text .eyebrow {
+    color:var(--mocha) !important;
+    letter-spacing:.23em;
+    font-size:.72rem;
+    font-weight:700;
+}
+
+.page-banner h1 {
+    color:var(--olive) !important;
+    font-family:Georgia,'Times New Roman',serif !important;
+    font-size:clamp(2.7rem,4.8vw,4.7rem) !important;
+    line-height:1.08 !important;
+    font-weight:500 !important;
+    margin:18px 0;
+}
+
+.page-banner p:not(.eyebrow) {
+    color:#6b5948 !important;
+    line-height:1.9;
+    font-size:1.02rem;
+}
+
+.books-intro-photo {
+    height:310px;
+    overflow:hidden;
+    border-radius:48% 48% 3px 3px;
+    box-shadow:0 15px 35px rgba(62,53,44,.14);
+}
+
+.books-intro-photo img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* COLLECTION HEADING */
+
+.category-section {
+    background:var(--ivory) !important;
+    padding:75px 20px 90px !important;
+}
+
+.section-heading {
+    margin-bottom:38px !important;
+}
+
+.section-heading .eyebrow {
+    color:var(--mocha) !important;
+    letter-spacing:.22em;
+    font-size:.72rem;
+}
+
+.section-heading h2 {
+    color:var(--olive) !important;
+    font-family:Georgia,'Times New Roman',serif !important;
+    font-size:clamp(2.2rem,4vw,3.3rem) !important;
+    font-weight:500 !important;
+}
+
+.section-heading p:last-child {
+    color:#746451 !important;
+}
+
+/* BOOK GRID */
+
+#booksProductGrid {
+    display:grid !important;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:25px;
+    width:min(1250px,96%);
+    margin:0 auto;
+}
+
+#booksProductGrid .product-card {
+    min-width:0;
+    box-sizing:border-box;
+    padding:20px 15px 18px;
+    text-align:center;
+    background:var(--cream) !important;
+    border:1px solid rgba(113,88,68,.16);
+    border-radius:3px !important;
+    box-shadow:0 8px 22px rgba(62,53,44,.07);
+    transition:transform .25s ease,box-shadow .25s ease;
+}
+
+#booksProductGrid .product-card:hover {
+    transform:translateY(-5px);
+    box-shadow:0 14px 30px rgba(62,53,44,.13);
+}
+
+#booksProductGrid .book-cover-area {
+    width:150px;
+    height:220px;
+    margin:0 auto 17px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#E5D6C2;
+    box-shadow:0 6px 15px rgba(62,53,44,.18);
+    overflow:hidden;
+}
+
+#booksProductGrid .online-book-cover {
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    display:none;
+    background:var(--cream);
+}
+
+#booksProductGrid .cover-fallback {
+    position:absolute;
+    inset:0;
+    display:flex;
+    box-sizing:border-box;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    padding:16px 12px;
+    text-align:center;
+    color:var(--cream);
+    background:linear-gradient(145deg,#596044,#343a28);
+    border:5px solid #A5A889;
+    font-family:Georgia,serif;
+}
+
+#booksProductGrid .cover-fallback strong {
+    font-size:15px;
+    line-height:1.35;
+}
+
+#booksProductGrid .cover-fallback span {
+    margin-top:12px;
+    font-size:10px;
+}
+
+#booksProductGrid h3 {
+    color:var(--olive) !important;
+    font-family:Georgia,'Times New Roman',serif !important;
+    font-size:1.05rem !important;
+    line-height:1.4;
+    font-weight:500 !important;
+    min-height:45px;
+    margin:8px 0;
+}
+
+#booksProductGrid .book-author {
+    color:#796754 !important;
+    font-size:.86rem;
+    min-height:25px;
+    margin:7px 0 10px;
+}
+
+#booksProductGrid .product-card > strong {
+    display:block;
+    color:var(--mocha);
+    font-size:1.05rem;
+    margin:10px 0 14px;
+}
+
+/* ADD TO CART — created by existing shop.js */
+
+#booksProductGrid .add-cart-btn {
+    display:block;
+    width:100%;
+    padding:12px 10px;
+    border:1px solid var(--olive);
+    border-radius:2px;
+    background:var(--olive);
+    color:var(--cream);
+    font-size:.85rem;
+    letter-spacing:.05em;
+    cursor:pointer;
+    transition:background .2s ease;
+}
+
+#booksProductGrid .add-cart-btn:hover {
+    background:var(--mocha);
+    border-color:var(--mocha);
+}
+
+/* FOOTER */
+
+.site-footer {
+    background:var(--olive) !important;
+    color:var(--cream) !important;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+    #booksProductGrid {
+        grid-template-columns:repeat(3,minmax(0,1fr));
+    }
+
+    .page-banner {
+        gap:30px;
+    }
+}
+
+@media(max-width:680px) {
+    .page-banner {
+        grid-template-columns:1fr;
+        gap:25px;
+        padding:48px 22px !important;
+    }
+
+    .page-banner h1 {
+        font-size:2.8rem !important;
+    }
+
+    .books-intro-photo {
+        height:260px;
+    }
+
+    #booksProductGrid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:13px;
+        width:100%;
+    }
+
+    #booksProductGrid .product-card {
+        padding:13px 9px;
+    }
+
+    #booksProductGrid .book-cover-area {
+        width:120px;
+        height:180px;
+    }
+
+    #booksProductGrid h3 {
+        font-size:.94rem !important;
+    }
+
+    #booksProductGrid .book-author {
+        font-size:.78rem;
+    }
+
+    #booksProductGrid .add-cart-btn {
+        font-size:.78rem;
+        padding:10px 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="../index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="../index.html">Home</a>
+        <a href="books.html" class="active">Books</a>
+        <a href="cafe.html">Café</a>
+        <a href="flowers.html">Flowers</a>
+        <a href="gifts.html">Gifts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="../login.html" class="header-action">
+            <span class="action-icon">♙</span>
+            <span>Login</span>
+        </a>
+
+        <a href="../cart.html" class="header-action">
+            <span class="action-icon">♧</span>
+            <span>Cart</span>
+        </a>
+    </div>
+</header>
+
+<main>
+
+    <!-- EDITORIAL BOOKS INTRO -->
+    <section class="page-banner">
+
+        <div class="books-intro-text">
+            <p class="eyebrow">A WORLD BETWEEN THE PAGES</p>
+
+            <h1>Every Book Opens a New Little World.</h1>
+
+            <p>
+                From inspiring reads to unforgettable stories,
+                discover books that stay with you long after
+                the final page.
+            </p>
+
+            <p>
+                Find your next favourite among our thoughtfully
+                selected collection.
+            </p>
+        </div>
+
+        <div class="books-intro-photo">
+            <img
+                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1100&q=85"
+                alt="Warm and inviting library filled with books"
+            >
+        </div>
+
+    </section>
+
+    <!-- BOOK COLLECTION -->
+    <section class="category-section">
+
+        <div class="section-heading">
+            <p class="eyebrow">THE TRES ENCANTOS BOOKSHELF</p>
+            <h2>Find Your Next Favourite</h2>
+            <p>Stories, ideas and beautiful little escapes await.</p>
+        </div>
+
+        <div class="product-grid" id="booksProductGrid"></div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+
+<script>
+(() => {
+    "use strict";
+
+    const books = [
+        { title: "Atomic Habits", author: "James Clear", price: 499 },
+        { title: "The Psychology of Money", author: "Morgan Housel", price: 399 },
+
+        {
+            title: "No Excuses!",
+            author: "Brian Tracy",
+            price: 349,
+            cover: "https://books.google.com/books/content?id=0XvOEAAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api"
+        },
+
+        { title: "November 9", author: "Colleen Hoover", price: 349 },
+
+        {
+            title: "Ikigai",
+            author: "Hector Garcia and Francesc Miralles",
+            price: 299,
+            cover: "https://covers.openlibrary.org/b/isbn/9781786330895-L.jpg"
+        },
+
+        { title: "The Alchemist", author: "Paulo Coelho", price: 299 },
+
+        {
+            title: "Pride and Prejudice",
+            author: "Jane Austen",
+            price: 249,
+            cover: "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg"
+        },
+
+        { title: "A Court of Thorns and Roses", author: "Sarah J. Maas", price: 499 },
+        { title: "A Court of Mist and Fury", author: "Sarah J. Maas", price: 499 },
+        { title: "A Court of Wings and Ruin", author: "Sarah J. Maas", price: 499 },
+        { title: "A Court of Frost and Starlight", author: "Sarah J. Maas", price: 399 },
+        { title: "A Court of Silver Flames", author: "Sarah J. Maas", price: 499 },
+
+        {
+            title: "A Court of Thorns and Roses - Complete Series Bundle",
+            author: "Sarah J. Maas",
+            price: 2199,
+            bundleFrom: "A Court of Thorns and Roses"
+        },
+
+        { title: "Shatter Me", author: "Tahereh Mafi", price: 399 },
+        { title: "Unravel Me", author: "Tahereh Mafi", price: 399 },
+        { title: "Ignite Me", author: "Tahereh Mafi", price: 399 },
+        { title: "Restore Me", author: "Tahereh Mafi", price: 399 },
+        { title: "Defy Me", author: "Tahereh Mafi", price: 399 },
+        { title: "Imagine Me", author: "Tahereh Mafi", price: 399 },
+        { title: "Destroy Me", author: "Tahereh Mafi", price: 299 },
+        { title: "Fracture Me", author: "Tahereh Mafi", price: 299 },
+        { title: "Shadow Me", author: "Tahereh Mafi", price: 299 },
+        { title: "Reveal Me", author: "Tahereh Mafi", price: 299 },
+        { title: "Believe Me", author: "Tahereh Mafi", price: 299 },
+
+        {
+            title: "Shatter Me - Complete Series Bundle",
+            author: "Tahereh Mafi",
+            price: 2399,
+            bundleFrom: "Shatter Me"
+        }
+    ];
+
+    const grid = document.getElementById("booksProductGrid");
+    const cards = new Map();
+    const loadedCoverUrls = new Map();
+
+    function normalize(value) {
+        return String(value || "")
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, " ")
+            .trim();
+    }
+
+    function makeFallback(title, author) {
+        const cover = document.createElement("div");
+        cover.className = "cover-fallback";
+
+        const titleText = document.createElement("strong");
+        titleText.textContent = title;
+
+        const authorText = document.createElement("span");
+        authorText.textContent = author;
+
+        cover.append(titleText, authorText);
+        return cover;
+    }
+
+    function createCard(book) {
+        const card = document.createElement("article");
+        card.className = "product-card";
+
+        const coverArea = document.createElement("div");
+        coverArea.className = "book-cover-area";
+
+        const fallback = makeFallback(book.title, book.author);
+
+        const image = document.createElement("img");
+        image.className = "online-book-cover";
+        image.alt = book.title + " English edition book cover";
+        image.loading = "eager";
+        image.decoding = "async";
+
+        image.addEventListener("load", () => {
+            if (image.naturalWidth > 20) {
+                fallback.style.display = "none";
+                image.style.display = "block";
+
+                const finalUrl = image.currentSrc || image.src;
+                loadedCoverUrls.set(book.title, finalUrl);
+            }
+        });
+
+        image.addEventListener("error", () => {
+            image.remove();
+            fallback.style.display = "flex";
+        });
+
+        coverArea.append(image, fallback);
+
+        const heading = document.createElement("h3");
+        heading.textContent = book.title;
+
+        const byline = document.createElement("p");
+        byline.className = "book-author";
+        byline.textContent = book.author;
+
+        const price = document.createElement("strong");
+        price.textContent = "₹" + book.price.toLocaleString("en-IN");
+
+        card.append(coverArea, heading, byline, price);
+        grid.appendChild(card);
+
+        cards.set(book.title, {
+            card,
+            image,
+            fallback
+        });
+    }
+
+    function loadImage(item, url) {
+        return new Promise(resolve => {
+            if (!url) {
+                resolve(false);
+                return;
+            }
+
+            const image = item.image;
+
+            image.onload = () => {
+                if (image.naturalWidth > 20) {
+                    image.style.display = "block";
+                    item.fallback.style.display = "none";
+
+                    const finalUrl = image.currentSrc || image.src;
+                    loadedCoverUrls.set(
+                        item.card.querySelector("h3").textContent,
+                        finalUrl
+                    );
+
+                    resolve(true);
+                } else {
+                    image.remove();
+                    resolve(false);
+                }
+            };
+
+            image.onerror = () => {
+                image.remove();
+                item.fallback.style.display = "flex";
+                resolve(false);
+            };
+
+            image.src = url;
+        });
+    }
+
+    async function findOnlineCover(book) {
+        const params = new URLSearchParams({
+            title: book.title,
+            author: book.author.split(" and ")[0],
+            limit: "10",
+            fields: "title,author_name,cover_i"
+        });
+
+        try {
+            const response = await fetch(
+                "https://openlibrary.org/search.json?" + params.toString()
+            );
+
+            if (!response.ok) return "";
+
+            const data = await response.json();
+            const wantedTitle = normalize(book.title);
+            const wantedAuthor = normalize(book.author.split(" and ")[0]);
+
+            const matches = (data.docs || []).filter(item => {
+                const returnedTitle = normalize(item.title);
+
+                return item.cover_i &&
+                    (
+                        returnedTitle === wantedTitle ||
+                        returnedTitle.includes(wantedTitle) ||
+                        wantedTitle.includes(returnedTitle)
+                    );
+            });
+
+            const exactAuthor = matches.find(item =>
+                (item.author_name || []).some(name =>
+                    normalize(name).includes(wantedAuthor)
+                )
+            );
+
+            const selected = exactAuthor || matches[0];
+
+            return selected
+                ? "https://covers.openlibrary.org/b/id/" +
+                    selected.cover_i + "-L.jpg"
+                : "";
+
+        } catch (error) {
+            return "";
+        }
+    }
+
+    async function loadBookCovers() {
+        const individualBooks = books.filter(book => !book.bundleFrom);
+
+        // Load the specified direct English-edition covers first.
+        for (const book of individualBooks.filter(item => item.cover)) {
+            await loadImage(cards.get(book.title), book.cover);
+        }
+
+        // Search for the remaining book covers online.
+        const remainingBooks = individualBooks.filter(item => !item.cover);
+
+        for (let i = 0; i < remainingBooks.length; i += 2) {
+            const batch = remainingBooks.slice(i, i + 2);
+
+            const urls = await Promise.all(
+                batch.map(book => findOnlineCover(book))
+            );
+
+            for (let j = 0; j < batch.length; j++) {
+                if (urls[j]) {
+                    await loadImage(cards.get(batch[j].title), urls[j]);
+                }
+            }
+
+            if (i + 2 < remainingBooks.length) {
+                await new Promise(resolve => setTimeout(resolve, 350));
+            }
+        }
+
+        // Reuse the first book cover for each complete-series bundle.
+        for (const bundle of books.filter(book => book.bundleFrom)) {
+            const sourceUrl = loadedCoverUrls.get(bundle.bundleFrom);
+
+            if (sourceUrl) {
+                await loadImage(cards.get(bundle.title), sourceUrl);
+            }
+        }
+    }
+
+    // Build all product cards before shop.js initialises Add to Cart.
+    books.forEach(createCard);
+
+    loadBookCovers();
+
+})();
+</script>
+
+<script src="../js/script.js"></script>
+<script src="../js/shop.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | TRES ENCANTOS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <a href="index.html" class="brand">
+        <span class="brand-symbol">❀</span>
+        <span class="brand-name">TRES ENCANTOS</span>
+        <span class="brand-subtitle">BOOKS · CAFÉ · FLOWERS</span>
+    </a>
+    <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="pages/books.html">Books</a>
+        <a href="pages/cafe.html">Café</a>
+        <a href="pages/flowers.html">Flowers</a>
+        <a href="pages/gifts.html">Gifts</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+    </nav>
+    
+<div class="header-actions">
+    <a href="login.html" class="header-action">
+        <span class="action-icon">♙</span>
+        <span>Login</span>
+    </a>
+    <a href="cart.html" class="header-action">
+        <span class="action-icon">♧</span>
+        <span>Cart</span>
+    </a>
+</div>
+
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">ALMOST YOURS</p>
+        <h1>Checkout</h1>
+        <p>A few details before your beautiful finds are on their way.</p>
+    </section>
+
+    <section class="category-section">
+        <div class="section-heading">
+            <p class="eyebrow">DELIVERY DETAILS</p>
+            <h2>Complete Your Order</h2>
+        </div>
+
+        <div class="story-content">
+            <form id="checkoutForm">
+                <p><label for="fullName">Full Name</label><br>
+                <input type="text" id="fullName" required></p>
+
+                <p><label for="email">Email Address</label><br>
+                <input type="email" id="email" required></p>
+
+                <p><label for="phone">Mobile Number</label><br>
+                <input type="tel" id="phone" required></p>
+
+                <p><label for="address">Delivery Address</label><br>
+                <textarea id="address" rows="4" required></textarea></p>
+
+                <p><label for="city">City</label><br>
+                <input type="text" id="city" required></p>
+
+                <p><label for="pincode">PIN Code</label><br>
+                <input type="text" id="pincode" required></p>
+
+                <p><label for="payment">Payment Method</label><br>
+                <select id="payment" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="Cash on Delivery">Cash on Delivery (Demo)</option>
+                    <option value="Online Payment">Online Payment (Demo)</option>
+                </select></p>
+
+                <button type="submit">Place Order</button>
+            </form>
+            <p id="checkoutMessage" aria-live="polite"></p>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <h2>TRES ENCANTOS</h2>
+    <p>Three Charms. One Beautiful Escape.</p>
+    <p>BOOKS · CAFÉ · FLOWERS</p>
+    <p class="copyright">© 2026 TRES ENCANTOS. All rights reserved.</p>
+</footer>
+<script src="js/script.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>
